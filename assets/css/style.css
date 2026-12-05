@@ -582,20 +582,16 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
    Bloc additif : aucun règle de la page d’accueil n’est modifiée.
    ============================================================ */
 
-/* ---------- Logo officiel sur plaquette blanche ---------- */
+/* ---------- Logo officiel, version blanche sur fond sombre ---------- */
 .brand-logo {
   height: 72px;
   width: auto;
   display: block;
-  background: #fff;
-  padding: 6px 10px;
 }
 .footer-logo {
   height: 120px;
   width: auto;
   display: block;
-  background: #fff;
-  padding: 10px 14px;
   margin-bottom: 18px;
 }
 
