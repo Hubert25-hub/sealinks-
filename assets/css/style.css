@@ -43,6 +43,8 @@ h1,h2,h3,.saira{font-family:'Saira',Helvetica,Arial,sans-serif;}
   border-bottom:var(--rule-thick);
 }
 .brand{grid-column:1 / span 5;}
+.brand-logo{height:72px;width:auto;display:block;}
+.footer-logo{height:120px;width:auto;display:block;}
 .brand-name{
   font-family:'Saira',sans-serif;font-weight:800;
   font-size:clamp(24px,2.6vw,36px);
