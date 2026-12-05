@@ -3,21 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sealinks LTD · Accueil — Atlas des routes</title>
-<meta name="description" content="Sealinks LTD, solutions maritimes et logistique portuaire à Lomé, Togo : opérations ship-to-ship, consignation maritime, relèves d'équipages, transit et logistique en Afrique de l’Ouest.">
+<title>Sealinks LTD · Accueil — Variante Radar de nuit</title>
+<meta name="description" content="Sealinks LTD, solutions maritimes et logistique portuaire à Lomé, Togo : opérations ship-to-ship, consignation maritime, relèves d'équipages, transit et logistique.">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<div class="topbar">
-  <div class="wrap">
-    <span>Atlas des services maritimes</span>
-    <span class="coords">Lomé · 6°08′ N — 1°13′ E</span>
-    <span class="hide-s">Golfe de Guinée · Afrique de l’Ouest</span>
-  </div>
-</div>
 
 <header class="site-header">
   <div class="wrap header-inner">
@@ -32,479 +24,271 @@
         <li><a href="a-propos.html">À propos</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="header-cta"><a class="btn" href="contact.html">Demander un devis</a></div>
+      <a class="btn btn-small" href="contact.html">Demander un devis</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-  <!-- ============ PLANCHE 01 : LA CARTE ============ -->
+  <!-- ============ HERO : l'écran de veille ============ -->
   <section class="hero">
-    <div class="wrap">
-      <div class="plate-head">
-        <span class="plate-no">Planche 01</span>
-        <span class="plate-kicker">La carte des opérations</span>
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/sealinks-photos/sts-aerien-proue.jpg" alt="">
+      <div class="hero-shade"></div>
+      <!-- Routes lumineuses -->
+      <svg class="hero-routes" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M120,640 C420,520 620,430 905,300" />
+        <path d="M905,300 C1060,225 1210,180 1330,150" />
+        <path d="M180,180 C480,240 700,265 905,300" />
+        <path d="M905,300 C1000,420 1080,540 1150,690" />
+        <circle class="blip" cx="120" cy="640" r="5" />
+        <circle class="blip-ring" cx="120" cy="640" r="14" />
+        <circle class="blip" cx="905" cy="300" r="6" />
+        <circle class="blip-ring" cx="905" cy="300" r="18" />
+        <circle class="blip" cx="1330" cy="150" r="5" />
+        <circle class="blip-ring" cx="1330" cy="150" r="14" />
+        <circle class="blip" cx="180" cy="180" r="4" />
+        <circle class="blip" cx="1150" cy="690" r="4" />
+      </svg>
+      <!-- Balayage radar -->
+      <div class="radar" aria-hidden="true">
+        <div class="radar-sweep"></div>
+        <span class="radar-ping p1"></span>
+        <span class="radar-ping p2"></span>
+        <span class="radar-ping p3"></span>
       </div>
-      <div class="hero-grid">
-        <div>
-          <h1>Des solutions <span class="accent">maritimes</span> complètes, à quai comme en pleine mer</h1>
-        </div>
-        <div class="hero-side">
-          <p>Sealinks accompagne les armateurs, les agences maritimes et les opérateurs dans leurs opérations ship-to-ship, la consignation de leurs navires et la logistique de leurs cargaisons, au Togo et dans la sous-région. Tout part d’un point sur la carte : Lomé.</p>
-          <div class="hero-actions">
-            <a class="btn" href="#services">Lire l’index des services</a>
-            <a class="btn btn-ghost" href="contact.html">Nous contacter</a>
-          </div>
-        </div>
+    </div>
+
+    <div class="wrap hero-inner">
+      <p class="readout hero-readout">06°08′ N — 001°13′ E · Lomé, Togo · Veille permanente</p>
+      <h1>Des solutions <span class="glow-word">maritimes</span> complètes, à quai comme en pleine mer</h1>
+      <p class="lead">Sealinks accompagne les armateurs, les agences maritimes et les opérateurs dans leurs opérations ship-to-ship, la consignation de leurs navires et la logistique de leurs cargaisons, au Togo et dans la sous-région.</p>
+      <div class="hero-actions">
+        <a class="btn" href="services.html">Découvrir nos services</a>
+        <a class="btn btn-ghost" href="contact.html">Nous contacter</a>
       </div>
+    </div>
 
-      <figure class="map-frame">
-        <div class="map-frame-head">
-          <span class="map-frame-title">Carte des zones desservies <span class="thin">— Golfe de Guinée</span></span>
-          <span class="map-frame-meta">Tracé schématique · Échelle indicative</span>
-        </div>
-        <div class="map-scroll">
-          <svg viewBox="0 0 920 600" role="img" aria-label="Carte stylisée du golfe de Guinée : Lomé, port principal, relié à Abidjan, Tema, Cotonou, Lagos, Ouagadougou et Bamako">
-            <defs>
-              <style>
-                .grat{stroke:rgba(86,197,233,.08);stroke-width:1;}
-                .grat-lab{font-family:'Inter',sans-serif;font-size:10.5px;fill:rgba(159,195,228,.55);letter-spacing:.08em;}
-                .country{font-family:'Saira',sans-serif;font-weight:600;font-size:13px;letter-spacing:.38em;fill:rgba(244,248,252,.30);}
-                .ocean{font-family:'Saira',sans-serif;font-weight:600;font-size:15px;letter-spacing:.5em;fill:rgba(159,195,228,.42);}
-                .pname{font-family:'Saira',sans-serif;font-weight:600;font-size:17px;fill:#fff;letter-spacing:.03em;paint-order:stroke;stroke:rgba(10,33,56,.65);stroke-width:3.5px;}
-                .pname-hub{font-family:'Saira',sans-serif;font-weight:800;font-size:20px;fill:#fff;letter-spacing:.04em;paint-order:stroke;stroke:rgba(10,33,56,.65);stroke-width:4px;}
-                .pcoord{font-family:'Inter',sans-serif;font-size:11px;fill:#9FC3E4;letter-spacing:.07em;paint-order:stroke;stroke:rgba(10,33,56,.65);stroke-width:3px;}
-                .route-sea{fill:none;stroke:#56C5E9;stroke-width:2;stroke-dasharray:7 6;opacity:.85;}
-                .route-land{fill:none;stroke:#56C5E9;stroke-width:2;stroke-dasharray:2.5 5.5;opacity:.8;}
-                .zone-letter{font-family:'Saira',sans-serif;font-weight:800;font-size:14px;fill:#0A2138;}
-              </style>
-            </defs>
+    <div class="hero-strip">
+      <div class="wrap strip-inner">
+        <span>Ship-to-ship</span>
+        <span class="strip-sep" aria-hidden="true"></span>
+        <span>Consignation</span>
+        <span class="strip-sep" aria-hidden="true"></span>
+        <span>Équipages</span>
+        <span class="strip-sep" aria-hidden="true"></span>
+        <span>Logistique</span>
+      </div>
+    </div>
+  </section>
 
-            <!-- Fond de mer -->
-            <rect x="0" y="0" width="920" height="600" fill="#0E2C49"/>
-            <!-- Graticule -->
-            <g>
-              <line class="grat" x1="220" y1="0" x2="220" y2="600"/><line class="grat" x1="340" y1="0" x2="340" y2="600"/>
-              <line class="grat" x1="460" y1="0" x2="460" y2="600"/><line class="grat" x1="580" y1="0" x2="580" y2="600"/>
-              <line class="grat" x1="700" y1="0" x2="700" y2="600"/><line class="grat" x1="820" y1="0" x2="820" y2="600"/>
-              <line class="grat" x1="0" y1="137" x2="920" y2="137"/><line class="grat" x1="0" y1="231" x2="920" y2="231"/>
-              <line class="grat" x1="0" y1="325" x2="920" y2="325"/><line class="grat" x1="0" y1="419" x2="920" y2="419"/>
-              <line class="grat" x1="0" y1="513" x2="920" y2="513"/>
-              <text class="grat-lab" x="220" y="22" text-anchor="middle">6° O</text>
-              <text class="grat-lab" x="340" y="22" text-anchor="middle">4° O</text>
-              <text class="grat-lab" x="460" y="22" text-anchor="middle">2° O</text>
-              <text class="grat-lab" x="580" y="22" text-anchor="middle">0°</text>
-              <text class="grat-lab" x="700" y="22" text-anchor="middle">2° E</text>
-              <text class="grat-lab" x="820" y="22" text-anchor="middle">4° E</text>
-              <text class="grat-lab" x="10" y="141">12° N</text>
-              <text class="grat-lab" x="10" y="235">10° N</text>
-              <text class="grat-lab" x="10" y="329">8° N</text>
-              <text class="grat-lab" x="10" y="423">6° N</text>
-              <text class="grat-lab" x="10" y="517">4° N</text>
-            </g>
-
-            <!-- Terre -->
-            <path d="M-5,502 C 90,490 200,472 300,458 C 380,447 450,440 520,437 C 580,435 620,424 653,412 C 690,402 745,398 790,399 C 835,401 862,428 885,462 C 900,486 912,505 925,528 L925,-5 L-5,-5 Z"
-                  fill="#26537F" stroke="#7FB2DC" stroke-width="1.6"/>
-            <!-- Liseré de côte (écho bathymétrique) -->
-            <path d="M-5,536 C 90,524 200,506 300,492 C 380,481 450,474 520,471 C 580,469 620,458 653,446 C 690,436 745,432 790,433 C 835,435 862,462 885,496 C 900,520 912,539 925,562"
-                  fill="none" stroke="rgba(86,197,233,.13)" stroke-width="1.2" stroke-dasharray="2 5"/>
-
-            <!-- Noms de pays et d’océan -->
-            <text class="country" x="215" y="74" text-anchor="middle">MALI</text>
-            <text class="country" x="398" y="64" text-anchor="middle">BURKINA FASO</text>
-            <text class="country" x="222" y="318" text-anchor="middle">CÔTE D’IVOIRE</text>
-            <text class="country" x="472" y="356" text-anchor="middle">GHANA</text>
-            <text class="country" x="678" y="298" text-anchor="middle">TOGO</text>
-            <text class="country" x="758" y="330" text-anchor="middle">BÉNIN</text>
-            <text class="country" x="852" y="262" text-anchor="middle">NIGERIA</text>
-            <text class="ocean" x="330" y="560" text-anchor="middle">GOLFE DE GUINÉE</text>
-
-            <!-- Liaisons depuis Lomé -->
-            <g>
-              <path class="route-sea"  d="M653,412 Q505,470 339,452"/>
-              <path class="route-sea"  d="M653,412 Q614,440 581,436"/>
-              <path class="route-sea"  d="M653,412 Q692,394 725,402"/>
-              <path class="route-sea"  d="M653,412 Q724,430 782,399"/>
-              <path class="route-land" d="M653,412 Q596,262 489,120"/>
-              <path class="route-land" d="M653,412 C500,318 268,206 100,107"/>
-              <path class="route-sea"  d="M653,412 Q646,462 610,505"/>
-            </g>
-
-            <!-- Repères de zones -->
-            <g>
-              <circle cx="688" cy="306" r="13" fill="#56C5E9"/><text class="zone-letter" x="688" y="311" text-anchor="middle">B</text>
-              <circle cx="420" cy="290" r="13" fill="#56C5E9"/><text class="zone-letter" x="420" y="295" text-anchor="middle">C</text>
-              <circle cx="548" cy="514" r="13" fill="#56C5E9"/><text class="zone-letter" x="548" y="519" text-anchor="middle">A</text>
-            </g>
-
-            <!-- Ports secondaires -->
-            <g fill="#56C5E9" stroke="#fff" stroke-width="1.4">
-              <circle cx="339" cy="452" r="6.5"/>
-              <circle cx="581" cy="436" r="6.5"/>
-              <circle cx="725" cy="402" r="6.5"/>
-              <circle cx="782" cy="399" r="6.5"/>
-            </g>
-            <!-- Destinations intérieures -->
-            <g fill="#0E2C49" stroke="#56C5E9" stroke-width="2">
-              <rect x="482" y="113" width="13" height="13" transform="rotate(45 489 120)"/>
-              <rect x="93" y="100" width="13" height="13" transform="rotate(45 100 107)"/>
-            </g>
-            <circle cx="489" cy="120" r="2.6" fill="#56C5E9"/>
-            <circle cx="100" cy="107" r="2.6" fill="#56C5E9"/>
-            <!-- Point d’opérations en mer -->
-            <g>
-              <circle cx="610" cy="505" r="10" fill="none" stroke="#56C5E9" stroke-width="2"/>
-              <path d="M610,498 v14 M603,505 h14" stroke="#56C5E9" stroke-width="2"/>
-            </g>
-            <!-- Lomé, port principal -->
-            <g>
-              <circle cx="653" cy="412" r="15" fill="rgba(86,197,233,.14)" stroke="#56C5E9" stroke-width="2"/>
-              <circle cx="653" cy="412" r="6" fill="#fff"/>
-            </g>
-
-            <!-- Étiquettes -->
-            <g>
-              <text class="pname" x="339" y="482" text-anchor="middle">Abidjan</text>
-              <text class="pcoord" x="339" y="499" text-anchor="middle">5°17′ N · 4°01′ O</text>
-
-              <text class="pname" x="581" y="470" text-anchor="middle">Tema</text>
-              <text class="pcoord" x="581" y="487" text-anchor="middle">5°38′ N · 0°01′ E</text>
-
-              <text class="pname-hub" x="634" y="382" text-anchor="end">LOMÉ</text>
-              <text class="pcoord" x="634" y="400" text-anchor="end">6°08′ N · 1°13′ E</text>
-
-              <text class="pname" x="724" y="372" text-anchor="middle">Cotonou</text>
-              <text class="pcoord" x="724" y="389" text-anchor="middle">6°21′ N · 2°25′ E</text>
-
-              <text class="pname" x="796" y="424" text-anchor="start">Lagos</text>
-              <text class="pcoord" x="796" y="441" text-anchor="start">6°27′ N · 3°24′ E</text>
-
-              <text class="pname" x="508" y="115" text-anchor="start">Ouagadougou</text>
-              <text class="pcoord" x="508" y="132" text-anchor="start">12°22′ N · 1°31′ O</text>
-
-              <text class="pname" x="119" y="102" text-anchor="start">Bamako</text>
-              <text class="pcoord" x="119" y="119" text-anchor="start">12°38′ N · 8°00′ O</text>
-
-              <text class="pname" x="610" y="546" text-anchor="middle" style="font-size:13.5px;">ZONE D’OPÉRATIONS STS</text>
-              <text class="pcoord" x="610" y="563" text-anchor="middle">(zone d’exemple)</text>
-            </g>
-
-            <!-- Rose des vents -->
-            <g transform="translate(105,498)">
-              <circle r="36" fill="rgba(10,33,56,.55)" stroke="rgba(86,197,233,.5)" stroke-width="1"/>
-              <circle r="26" fill="none" stroke="rgba(86,197,233,.25)" stroke-width="1"/>
-              <polygon points="0,-35 6,-6 35,0 6,6 0,35 -6,6 -35,0 -6,-6" fill="rgba(86,197,233,.28)" stroke="#56C5E9" stroke-width="1"/>
-              <polygon points="0,-23 4,-4 23,0 4,4 0,23 -4,4 -23,0 -4,-4" fill="rgba(86,197,233,.35)" transform="rotate(45)"/>
-              <circle r="2.6" fill="#56C5E9"/>
-              <text x="0" y="-45" text-anchor="middle" style="font-family:'Saira',sans-serif;font-weight:700;font-size:13px;fill:#fff;">N</text>
-            </g>
-
-            <!-- Barre d’échelle -->
-            <g transform="translate(724,536)">
-              <text class="grat-lab" x="0" y="0" text-anchor="middle">0</text>
-              <text class="grat-lab" x="55" y="0" text-anchor="middle">100</text>
-              <text class="grat-lab" x="110" y="0" text-anchor="middle">200</text>
-              <rect x="0" y="6" width="55" height="6" fill="#56C5E9"/>
-              <rect x="55" y="6" width="55" height="6" fill="none" stroke="#7FB2DC" stroke-width="1"/>
-              <text class="grat-lab" x="0" y="30">KM · ÉCHELLE INDICATIVE</text>
-            </g>
-
-            <!-- Cadre intérieur -->
-            <rect x="6" y="6" width="908" height="588" fill="none" stroke="rgba(127,178,220,.35)" stroke-width="1"/>
-          </svg>
-        </div>
-        <span class="map-scroll-hint">Carte complète : faites défiler latéralement</span>
-        <div class="map-legend" aria-label="Légende de la carte">
-          <span class="li">
-            <svg width="22" height="16" viewBox="0 0 22 16"><circle cx="11" cy="8" r="6.5" fill="rgba(86,197,233,.14)" stroke="#56C5E9" stroke-width="1.6"/><circle cx="11" cy="8" r="2.6" fill="#fff"/></svg>
-            Port principal — Lomé
-          </span>
-          <span class="li">
-            <svg width="22" height="16" viewBox="0 0 22 16"><circle cx="11" cy="8" r="5" fill="#56C5E9" stroke="#fff" stroke-width="1.2"/></svg>
-            Port desservi (exemple)
-          </span>
-          <span class="li">
-            <svg width="22" height="16" viewBox="0 0 22 16"><rect x="6" y="3" width="10" height="10" transform="rotate(45 11 8)" fill="#0E2C49" stroke="#56C5E9" stroke-width="1.6"/></svg>
-            Destination intérieure (exemple)
-          </span>
-          <span class="li">
-            <svg width="22" height="16" viewBox="0 0 22 16"><circle cx="11" cy="8" r="6" fill="none" stroke="#56C5E9" stroke-width="1.6"/><path d="M11,4 v8 M7,8 h8" stroke="#56C5E9" stroke-width="1.6"/></svg>
-            Zone d’opérations en mer (exemple)
-          </span>
-          <span class="li">
-            <svg width="30" height="16" viewBox="0 0 30 16"><path d="M2 8 H28" stroke="#56C5E9" stroke-width="2" stroke-dasharray="6 5"/></svg>
-            Liaison maritime
-          </span>
-          <span class="li">
-            <svg width="30" height="16" viewBox="0 0 30 16"><path d="M2 8 H28" stroke="#56C5E9" stroke-width="2" stroke-dasharray="2.5 5"/></svg>
-            Liaison terrestre
-          </span>
-        </div>
-        <figcaption class="map-caption">
-          <span class="cap-tag">Note de lecture</span>
-          <span>Carte stylisée : le tracé des côtes et les liaisons sont schématiques, dessinés pour illustrer les zones d’intervention de Sealinks. Les ports et destinations indiqués sont des exemples de zones desservies, à valider avec le client avant publication.</span>
-        </figcaption>
+  <!-- ============ PRÉSENTATION ============ -->
+  <section class="section intro">
+    <div class="wrap intro-grid">
+      <div class="intro-text">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Qui sommes-nous</p>
+        <h2>Un opérateur maritime ancré à Lomé</h2>
+        <p>Sealinks LTD est une société de services maritimes et de logistique. Nous intervenons là où les navires ont besoin d’un appui fiable : équipements pour les opérations ship-to-ship, assistance pendant l’escale, mouvements d’équipages et acheminement des marchandises.</p>
+        <p>Notre connaissance du terrain et des procédures locales nous permet de préparer chaque opération avec rigueur, puis de la conduire en coordination avec les capitaines, les autorités portuaires et les partenaires concernés.</p>
+        <ul class="signal-list">
+          <li>Location d’équipements pour opérations ship-to-ship</li>
+          <li>Consignation et assistance aux navires en escale</li>
+          <li>Relèves d’équipages et livraison de colis à bord</li>
+          <li>Logistique, transit et transport de vos marchandises</li>
+        </ul>
+        <p class="intro-cta"><a class="btn btn-ghost" href="a-propos.html">En savoir plus</a></p>
+      </div>
+      <figure class="duo-photo">
+        <img src="assets/sealinks-photos/sts-vue-laterale.jpg" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
+        <figcaption><span class="cap-dot" aria-hidden="true"></span>Signal 01 — Transbordement en rade de Lomé</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ============ PLANCHE 02 : L’OPÉRATEUR ============ -->
-  <section class="section">
+  <!-- ============ SERVICES : les signaux ============ -->
+  <section class="section services">
     <div class="wrap">
-      <div class="plate-head">
-        <span class="plate-no">Planche 02</span>
-        <span class="plate-kicker">L’opérateur derrière la carte</span>
+      <div class="section-head">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Nos services</p>
+        <h2>Quatorze activités, un seul cap</h2>
+        <p class="section-lead">De la préparation de l’opération à la fin de l’escale, nous couvrons les besoins essentiels des navires, des équipages et des marchandises.</p>
       </div>
-      <h2 class="plate-title">Un opérateur maritime ancré à Lomé</h2>
-      <div class="plate-rule"></div>
-      <div style="max-width:76ch;margin-top:22px;">
-        <p style="color:var(--paper-dim);margin-bottom:14px;">Sealinks LTD est une société de services maritimes et de logistique. Nous intervenons là où les navires ont besoin d’un appui fiable : équipements pour les opérations ship-to-ship, assistance pendant l’escale, mouvements d’équipages et acheminement des marchandises.</p>
-        <p style="color:var(--paper-dim);">Notre connaissance du terrain et des procédures locales nous permet de préparer chaque opération avec rigueur, puis de la conduire en coordination avec les capitaines, les autorités portuaires et les partenaires concernés.</p>
+
+      <div class="group">
+        <h3 class="group-label"><span class="group-code">Domaine 01</span> Opérations maritimes</h3>
+        <div class="panels">
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · STS</span><span class="panel-num">01</span></p>
+            <h4>Location d’équipements ship-to-ship</h4>
+            <p>Mise à disposition des équipements nécessaires aux opérations de transbordement entre navires : défenses, flexibles et matériel d’assistance, livrés et mis en place selon le plan d’opération.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · CONS</span><span class="panel-num">02</span></p>
+            <h4>Consignation maritime</h4>
+            <p>Représentation de vos navires auprès des autorités portuaires et coordination complète de l’escale, de l’arrivée au départ du navire.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · CRTG</span><span class="panel-num">03</span></p>
+            <h4>Courtage maritime</h4>
+            <p>Mise en relation et accompagnement dans la négociation entre armateurs, affréteurs et opérateurs pour vos opérations commerciales et vos affrètements.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · CREW</span><span class="panel-num">04</span></p>
+            <h4>Relèves d’équipages</h4>
+            <p>Organisation des embarquements et des débarquements : accueil des marins, transferts, hébergement si nécessaire et coordination avec les formalités locales.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · COLIS</span><span class="panel-num">05</span></p>
+            <h4>Livraison de colis et documents aux navires</h4>
+            <p>Acheminement rapide de vos colis, courriers et documents officiels jusqu’au bord, en rade comme à quai, avec confirmation de remise.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · PDR</span><span class="panel-num">06</span></p>
+            <h4>Fourniture de pièces de rechange</h4>
+            <p>Recherche, achat et livraison de pièces de rechange pour navires, avec une coordination pensée pour limiter le temps d’immobilisation de vos unités.</p>
+          </article>
+        </div>
       </div>
-      <div class="reperes">
-        <div class="repere">
-          <span class="r-letter">01</span>
-          <h3>Équipe expérimentée</h3>
-          <p>Des professionnels du maritime qui connaissent le terrain, les navires et les procédures locales.</p>
-        </div>
-        <div class="repere">
-          <span class="r-letter">02</span>
-          <h3>Réactivité</h3>
-          <p>Les opérations n’attendent pas : nous nous organisons pour répondre présents quand vos navires arrivent.</p>
-        </div>
-        <div class="repere">
-          <span class="r-letter">03</span>
-          <h3>Sécurité d’abord</h3>
-          <p>Chaque opération est préparée et conduite dans le respect des procédures de sécurité maritime.</p>
-        </div>
-        <div class="repere">
-          <span class="r-letter">04</span>
-          <h3>Interlocuteur unique</h3>
-          <p>Un seul contact pour coordonner vos équipements, vos équipages, vos pièces et vos documents.</p>
+
+      <div class="group">
+        <h3 class="group-label"><span class="group-code">Domaine 02</span> Logistique et transport</h3>
+        <div class="panels">
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · TRS</span><span class="panel-num">07</span></p>
+            <h4>Transit</h4>
+            <p>Gestion des formalités de transit de vos marchandises et accompagnement dans les démarches documentaires liées à leur circulation.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · LOG</span><span class="panel-num">08</span></p>
+            <h4>Logistique</h4>
+            <p>Coordination de la chaîne logistique complète : réception, stockage temporaire, préparation et expédition de vos biens.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · MAN</span><span class="panel-num">09</span></p>
+            <h4>Manutention</h4>
+            <p>Organisation des opérations de manutention portuaire, chargement et déchargement, en coordination avec les opérateurs du port.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · TRP</span><span class="panel-num">10</span></p>
+            <h4>Transport</h4>
+            <p>Acheminement de vos marchandises et équipements par voie terrestre, du port vers leur destination et inversement.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · IEX</span><span class="panel-num">11</span></p>
+            <h4>Import-export</h4>
+            <p>Accompagnement de vos opérations d’importation et d’exportation, en lien avec vos fournisseurs, vos clients et les intervenants de la chaîne.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · SHP</span><span class="panel-num">12</span></p>
+            <h4>Shipping</h4>
+            <p>Coordination des mouvements de navires et des opérations commerciales associées, pour des escales préparées et sans surprise.</p>
+          </article>
         </div>
       </div>
+
+      <div class="group">
+        <h3 class="group-label"><span class="group-code">Domaine 03</span> Services aux entreprises</h3>
+        <div class="panels panels-two">
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · REP</span><span class="panel-num">13</span></p>
+            <h4>Représentation commerciale</h4>
+            <p>Représentation de vos intérêts commerciaux sur place : présence locale, suivi de vos partenaires et relais de vos opérations dans la sous-région.</p>
+          </article>
+          <article class="panel">
+            <p class="panel-top"><span class="sig">SIG · CNS</span><span class="panel-num">14</span></p>
+            <h4>Conseil maritime, portuaire et logistique</h4>
+            <p>Un regard expérimenté sur vos projets et vos opérations : faisabilité, organisation, choix des partenaires et mise en place des procédures.</p>
+          </article>
+        </div>
+      </div>
+
+      <p class="services-note">Un besoin particulier ? Chaque opération a ses contraintes. Décrivez-nous votre besoin : nous étudions la solution adaptée avec vous, en toute transparence. <a href="contact.html">Parlons-en</a></p>
     </div>
   </section>
 
-  <!-- ============ PLANCHE 03 : INDEX DES SERVICES ============ -->
-  <section class="section" id="services">
+  <!-- ============ VEILLE : photos ============ -->
+  <section class="section veille">
     <div class="wrap">
-      <div class="plate-head">
-        <span class="plate-no">Planche 03</span>
-        <span class="plate-kicker">Index des services</span>
+      <div class="section-head">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Sur le terrain</p>
+        <h2>La veille, en images</h2>
+        <p class="section-lead">Des opérations conduites par nos équipes, entre rade et pleine mer, de jour comme de nuit.</p>
       </div>
-      <h2 class="plate-title">Quatorze activités, trois zones d’intervention</h2>
-      <div class="plate-rule"></div>
-      <p style="color:var(--paper-dim);max-width:76ch;margin-top:22px;">Chaque service est rangé dans la zone où il se joue : en mer, au port ou vers l’arrière-pays. Les lettres renvoient aux repères de la carte, en première planche.</p>
-
-      <!-- Zone A -->
-      <div class="zone">
-        <div class="zone-head">
-          <span class="zone-badge solid">A</span>
-          <h3>En mer — rade et large</h3>
-          <p class="zone-sub">Les opérations qui se jouent sur l’eau : transbordements, mouvements de navires et assistance jusqu’au bord.</p>
-        </div>
-        <div class="zone-list">
-          <article class="zone-item">
-            <span class="z-code">A.01</span>
-            <div>
-              <h4>Location d’équipements ship-to-ship</h4>
-              <p>Mise à disposition des équipements nécessaires aux transbordements entre navires : défenses, flexibles et matériel d’assistance, livrés et mis en place selon le plan d’opération.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">A.02</span>
-            <div>
-              <h4>Shipping</h4>
-              <p>Coordination des mouvements de navires et des opérations commerciales associées, pour des escales préparées et sans surprise.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">A.03</span>
-            <div>
-              <h4>Livraison de colis et documents aux navires</h4>
-              <p>Acheminement rapide de vos colis, courriers et documents officiels jusqu’au bord, en rade comme à quai, avec confirmation de remise.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">A.04</span>
-            <div>
-              <h4>Fourniture de pièces de rechange</h4>
-              <p>Recherche, achat et livraison de pièces de rechange pour navires, avec une coordination pensée pour limiter le temps d’immobilisation de vos unités.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Zone B -->
-      <div class="zone">
-        <div class="zone-head">
-          <span class="zone-badge solid">B</span>
-          <h3>Au port — quai et escale</h3>
-          <p class="zone-sub">Tout ce qui fait une escale réussie, de l’arrivée du navire à son départ.</p>
-        </div>
-        <div class="zone-list">
-          <article class="zone-item">
-            <span class="z-code">B.01</span>
-            <div>
-              <h4>Consignation maritime</h4>
-              <p>Représentation de vos navires auprès des autorités portuaires et des services concernés, coordination de l’escale et suivi des formalités, de l’arrivée au départ du navire.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">B.02</span>
-            <div>
-              <h4>Manutention</h4>
-              <p>Organisation des opérations de manutention portuaire, chargement et déchargement, en coordination avec les opérateurs du port.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">B.03</span>
-            <div>
-              <h4>Relèves d’équipages</h4>
-              <p>Organisation des embarquements et des débarquements : accueil des marins, transferts, hébergement si nécessaire et coordination avec les formalités locales.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">B.04</span>
-            <div>
-              <h4>Courtage maritime</h4>
-              <p>Mise en relation et accompagnement dans la négociation entre armateurs, affréteurs et opérateurs pour vos opérations commerciales et vos affrètements.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Zone C -->
-      <div class="zone">
-        <div class="zone-head">
-          <span class="zone-badge solid">C</span>
-          <h3>Arrière-pays — routes terrestres</h3>
-          <p class="zone-sub">La continuité terrestre de vos opérations, du port vers l’intérieur des terres.</p>
-        </div>
-        <div class="zone-list">
-          <article class="zone-item">
-            <span class="z-code">C.01</span>
-            <div>
-              <h4>Transit</h4>
-              <p>Gestion des formalités de transit de vos marchandises et accompagnement dans les démarches documentaires liées à leur circulation.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">C.02</span>
-            <div>
-              <h4>Logistique</h4>
-              <p>Coordination de la chaîne logistique complète : réception, stockage temporaire, préparation et expédition de vos biens.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">C.03</span>
-            <div>
-              <h4>Transport</h4>
-              <p>Acheminement de vos marchandises et équipements par voie terrestre, du port vers leur destination et inversement.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">C.04</span>
-            <div>
-              <h4>Import-export</h4>
-              <p>Accompagnement de vos opérations d’importation et d’exportation, en lien avec vos fournisseurs, vos clients et les intervenants de la chaîne.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Transversal -->
-      <div class="zone">
-        <div class="zone-head">
-          <span class="zone-badge">T</span>
-          <h3>Partout — appui transversal</h3>
-          <p class="zone-sub">Un appui qui ne dépend pas d’un lieu : représentation et conseil, partout dans la sous-région.</p>
-        </div>
-        <div class="zone-list">
-          <article class="zone-item">
-            <span class="z-code">T.01</span>
-            <div>
-              <h4>Représentation commerciale</h4>
-              <p>Représentation de vos intérêts commerciaux sur place : présence locale, suivi de vos partenaires et relais de vos opérations dans la sous-région.</p>
-            </div>
-          </article>
-          <article class="zone-item">
-            <span class="z-code">T.02</span>
-            <div>
-              <h4>Conseil maritime, portuaire et logistique</h4>
-              <p>Un regard expérimenté sur vos projets et vos opérations : faisabilité, organisation, choix des partenaires et mise en place des procédures.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <p style="margin-top:36px;"><a class="btn btn-ghost" href="services.html">La page Services complète</a></p>
-    </div>
-  </section>
-
-  <!-- ============ PLANCHE 04 : PHOTOGRAPHIES ============ -->
-  <section class="section">
-    <div class="wrap">
-      <div class="plate-head">
-        <span class="plate-no">Planche 04</span>
-        <span class="plate-kicker">Relevés photographiques</span>
-      </div>
-      <h2 class="plate-title">Les opérations, sur le terrain</h2>
-      <div class="plate-rule"></div>
-      <div class="photo-plates">
-        <figure class="photo-plate">
-          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers bord à bord sous un soleil éclatant">
-          <figcaption>
-            <span class="fig-no">Fig. 01 — Zone A · En mer</span>
-            <span class="fig-title">Transbordement entre pétroliers</span>
-            <p class="fig-note">Deux unités bord à bord, vues depuis l’arrière, pendant le transfert de cargaison.</p>
-          </figcaption>
+      <div class="watch-grid">
+        <figure class="watch-photo">
+          <img src="assets/sealinks-photos/sts-vue-plongeante.jpg" alt="Vue plongeante de deux pétroliers amarrés bord à bord en pleine mer">
+          <figcaption><span class="cap-dot" aria-hidden="true"></span>Transbordement entre pétroliers</figcaption>
         </figure>
-        <figure class="photo-plate">
+        <figure class="watch-photo">
           <img src="assets/sealinks-photos/plateforme-offshore.jpg" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
-          <figcaption>
-            <span class="fig-no">Fig. 02 — Zone A · Au large</span>
-            <span class="fig-title">Support aux opérations offshore</span>
-            <p class="fig-note">Plateforme auto-élévatrice au large, desservie et assistée par nos équipes.</p>
-          </figcaption>
+          <figcaption><span class="cap-dot" aria-hidden="true"></span>Support aux opérations offshore</figcaption>
         </figure>
-        <figure class="photo-plate">
+        <figure class="watch-photo">
           <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" alt="Deux navires amarrés bord à bord, assistés par un remorqueur">
-          <figcaption>
-            <span class="fig-no">Fig. 03 — Zone B · En rade</span>
-            <span class="fig-title">Assistance et remorquage</span>
-            <p class="fig-note">Navires à couple assistés par un remorqueur pendant la manœuvre d’approche.</p>
-          </figcaption>
+          <figcaption><span class="cap-dot" aria-hidden="true"></span>Assistance et remorquage</figcaption>
+        </figure>
+        <figure class="watch-photo">
+          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers bord à bord sous un soleil éclatant">
+          <figcaption><span class="cap-dot" aria-hidden="true"></span>Opérations au large</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- ============ PLANCHE 05 : CONTACT ============ -->
-  <section class="section">
+  <!-- ============ ENGAGEMENTS ============ -->
+  <section class="section engagements">
     <div class="wrap">
-      <div class="plate-head">
-        <span class="plate-no">Planche 05</span>
-        <span class="plate-kicker">Correspondance</span>
+      <div class="section-head">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Nos engagements</p>
+        <h2>Quatre repères, par tous les temps</h2>
       </div>
-      <div class="cta-plate" style="margin-top:26px;">
-        <div>
-          <h2>Un navire en escale, une opération à préparer ?</h2>
-          <p>Parlez-nous de votre besoin, nous vous répondons rapidement.</p>
-        </div>
-        <div>
-          <div class="cta-contacts" style="margin-bottom:20px;">
-            <span>Lomé, Togo — Port principal</span>
-            <span class="placeholder">[Téléphone à confirmer]</span>
-            <span class="placeholder">[Courriel à confirmer]</span>
-            <span class="placeholder">[Numéro WhatsApp à confirmer]</span>
+      <div class="pledges">
+        <div class="pledge">
+          <span class="pledge-letter" aria-hidden="true">A</span>
+          <div>
+            <h3>Équipe expérimentée</h3>
+            <p>Des professionnels du maritime qui connaissent le terrain, les navires et les procédures locales.</p>
           </div>
-          <a class="btn" href="contact.html">Contactez-nous</a>
+        </div>
+        <div class="pledge">
+          <span class="pledge-letter" aria-hidden="true">B</span>
+          <div>
+            <h3>Réactivité</h3>
+            <p>Les opérations n’attendent pas : nous nous organisons pour répondre présents quand vos navires arrivent.</p>
+          </div>
+        </div>
+        <div class="pledge">
+          <span class="pledge-letter" aria-hidden="true">C</span>
+          <div>
+            <h3>Sécurité d’abord</h3>
+            <p>Chaque opération est préparée et conduite dans le respect des procédures de sécurité maritime.</p>
+          </div>
+        </div>
+        <div class="pledge">
+          <span class="pledge-letter" aria-hidden="true">D</span>
+          <div>
+            <h3>Interlocuteur unique</h3>
+            <p>Un seul contact pour coordonner vos équipements, vos équipages, vos pièces et vos documents.</p>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta">
+    <div class="cta-radar" aria-hidden="true">
+      <div class="radar radar-small">
+        <div class="radar-sweep"></div>
+        <span class="radar-ping p1"></span>
+        <span class="radar-ping p2"></span>
+      </div>
+    </div>
+    <div class="wrap cta-inner">
+      <h2>Un navire en escale, une opération à préparer ?</h2>
+      <p>Parlez-nous de votre besoin, nous vous répondons rapidement.</p>
+      <a class="btn" href="contact.html">Contactez-nous</a>
     </div>
   </section>
 
@@ -527,12 +311,13 @@
         </ul>
       </div>
       <div>
-        <h4>Zones d’intervention</h4>
+        <h4>Services</h4>
         <ul>
-          <li><a href="#services">Zone A — En mer</a></li>
-          <li><a href="#services">Zone B — Au port</a></li>
-          <li><a href="#services">Zone C — Arrière-pays</a></li>
-          <li><a href="#services">Appui transversal</a></li>
+          <li><a href="services.html">Location d’équipements ship-to-ship</a></li>
+          <li><a href="services.html">Consignation maritime</a></li>
+          <li><a href="services.html">Relèves d’équipages</a></li>
+          <li><a href="services.html">Logistique et transit</a></li>
+          <li><a href="services.html">Courtage maritime</a></li>
         </ul>
       </div>
       <div>
