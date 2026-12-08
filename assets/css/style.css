@@ -464,6 +464,21 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
 .pledge h3 { font-size: 1.12rem; font-weight: 600; margin-bottom: 6px; }
 .pledge p { color: var(--text-dim); font-size: 0.95rem; }
 
+/* Nos valeurs : cartes photo (maquette du client) */
+.valeurs-head { max-width: 860px; margin-left: auto; margin-right: auto; text-align: center; }
+.valeurs-head .kicker { justify-content: center; }
+.values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px 28px; }
+.value-card img { display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 14px; }
+.value-card-wide { grid-column: 1 / -1; }
+.value-card-wide img { height: 350px; }
+.value-card h3 { font-size: 1.28rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; margin: 16px 0 4px; }
+.value-card p { color: var(--text-dim); font-size: 1rem; }
+.values-details { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 56px; }
+.value-detail { padding: 24px 0; border-top: 1px solid rgba(86, 197, 233, 0.14); }
+.value-detail h4 { font-size: 1.05rem; font-weight: 600; margin-bottom: 6px; }
+.value-detail p { color: var(--text-dim); font-size: 0.95rem; }
+.values-more { text-align: center; margin-top: 44px; }
+
 /* CTA */
 .cta {
   position: relative;
@@ -564,6 +579,8 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
 @media (max-width: 640px) {
   .section { padding: 76px 0; }
   .panels, .panels-two, .watch-grid, .pledges { grid-template-columns: 1fr; }
+  .values-grid, .values-details { grid-template-columns: 1fr; }
+  .value-card img, .value-card-wide img { height: 220px; }
   .watch-photo img { height: 240px; }
   .hero-inner { padding-top: 140px; padding-bottom: 48px; }
   .hero h1 { font-size: 2.35rem; }
