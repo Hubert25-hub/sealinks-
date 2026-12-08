@@ -509,6 +509,8 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
 .site-footer li { margin-bottom: 10px; color: var(--muted); font-size: 0.93rem; }
 .site-footer li a { color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
 .site-footer li a:hover { color: var(--glow); }
+.footer-socials a { color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
+.footer-socials a:hover { color: var(--glow); }
 .placeholder { color: #7E97A9; }
 .footer-bottom {
   border-top: 1px solid rgba(86, 197, 233, 0.13);
@@ -700,6 +702,8 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
   margin-bottom: 5px;
 }
 .info-row .val { color: var(--text); font-size: 0.97rem; }
+.info-row .val a { color: var(--text); text-decoration: none; transition: color 0.2s ease; }
+.info-row .val a:hover { color: var(--glow); }
 .block-text { color: var(--text-dim); font-size: 0.96rem; margin-bottom: 20px; }
 .after-btn { margin-top: 16px; font-size: 0.92rem; }
 .form-block {
