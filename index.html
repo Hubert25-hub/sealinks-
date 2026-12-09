@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sealinks LTD · Accueil — Variante Radar de nuit</title>
-<meta name="description" content="Sealinks LTD, solutions maritimes et logistique portuaire à Lomé, Togo : opérations ship-to-ship, consignation maritime, relèves d'équipages, transit et logistique.">
+<title data-i18n="title.home">Sealinks LTD · Accueil — Variante Radar de nuit</title>
+<meta name="description" data-i18n-meta="meta.home" content="Sealinks LTD, solutions maritimes et logistique portuaire à Lomé, Togo : opérations ship-to-ship, consignation maritime, relèves d'équipages, transit et logistique.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -13,19 +13,24 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Sealinks LTD, retour à l’accueil">
+    <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="Sealinks LTD, retour à l’accueil">
       <img class="brand-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
     </a>
-    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Navigation principale">
+    <button class="nav-toggle" data-i18n-aria="nav.open" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" data-i18n-aria="nav.main" aria-label="Navigation principale">
       <ul>
-        <li><a href="index.html" class="active">Accueil</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" class="active" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
       </ul>
-      <a class="btn btn-small" href="contact.html">Demander un devis</a>
+      <a class="btn btn-small" href="contact.html" data-i18n="nav.quote">Demander un devis</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" class="lang-btn" data-setlang="fr" aria-pressed="true">FR</button>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <button type="button" class="lang-btn" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 
@@ -61,12 +66,12 @@
     </div>
 
     <div class="wrap hero-inner">
-      <p class="readout hero-readout">06°08′ N — 001°13′ E · Lomé, Togo · Veille permanente</p>
-      <h1>Des solutions <span class="glow-word">maritimes</span> complètes, à quai comme en pleine mer</h1>
-      <p class="lead">À travers des solutions maritimes adaptées, nous accompagnons nos clients et partenaires avec rigueur, professionnalisme et engagement. Notre approche repose sur trois valeurs fondamentales (TIC) : Transparence, Intégrité et Confiance, soutenues par deux exigences essentielles : Sécurité et Performance.</p>
+      <p class="readout hero-readout" data-i18n="home.readout">06°08′ N — 001°13′ E · Lomé, Togo · Veille permanente</p>
+      <h1 data-i18n="home.h1">Des solutions <span class="glow-word">maritimes</span> complètes, à quai comme en pleine mer</h1>
+      <p class="lead" data-i18n="home.lead">À travers des solutions maritimes adaptées, nous accompagnons nos clients et partenaires avec rigueur, professionnalisme et engagement. Notre approche repose sur trois valeurs fondamentales (TIC) : Transparence, Intégrité et Confiance, soutenues par deux exigences essentielles : Sécurité et Performance.</p>
       <div class="hero-actions">
-        <a class="btn" href="services.html">Découvrir nos services</a>
-        <a class="btn btn-ghost" href="contact.html">Nous contacter</a>
+        <a class="btn" href="services.html" data-i18n="home.btn.services">Découvrir nos services</a>
+        <a class="btn btn-ghost" href="contact.html" data-i18n="home.btn.contact">Nous contacter</a>
       </div>
     </div>
 
@@ -74,11 +79,11 @@
       <div class="wrap strip-inner">
         <span>Ship-to-ship</span>
         <span class="strip-sep" aria-hidden="true"></span>
-        <span>Consignation</span>
+        <span data-i18n="home.strip.cons">Consignation</span>
         <span class="strip-sep" aria-hidden="true"></span>
-        <span>Équipages</span>
+        <span data-i18n="home.strip.crew">Équipages</span>
         <span class="strip-sep" aria-hidden="true"></span>
-        <span>Logistique</span>
+        <span data-i18n="home.strip.log">Logistique</span>
       </div>
     </div>
   </section>
@@ -87,22 +92,22 @@
   <section class="section intro">
     <div class="wrap intro-grid">
       <div class="intro-text">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Qui sommes-nous</p>
-        <h2>Un opérateur maritime ancré à Lomé</h2>
-        <p>Sealinks LTD est une société de services maritimes et de logistique. Nous intervenons là où les navires ont besoin d’un appui fiable : équipements pour les opérations ship-to-ship, assistance pendant l’escale, mouvements d’équipages et acheminement des marchandises.</p>
-        <p>Notre connaissance du terrain et des procédures locales nous permet de préparer chaque opération avec rigueur, puis de la conduire en coordination avec les capitaines, les autorités portuaires et les partenaires concernés.</p>
-        <p>Créée le 14 octobre 2026, Sealinks est une entreprise nouvelle, ancrée à Lomé. Notre zone d’intervention couvre les villes et pays d’Afrique de l’Ouest, et nous nous appuyons sur des partenariats dans le monde entier, notamment à Londres et en Amérique.</p>
+        <p class="kicker" data-i18n="kicker.who"><span class="kicker-dot" aria-hidden="true"></span>Qui sommes-nous</p>
+        <h2 data-i18n="home.intro.h2">Un opérateur maritime ancré à Lomé</h2>
+        <p data-i18n="home.intro.p1">Sealinks LTD est une société de services maritimes et de logistique. Nous intervenons là où les navires ont besoin d’un appui fiable : équipements pour les opérations ship-to-ship, assistance pendant l’escale, mouvements d’équipages et acheminement des marchandises.</p>
+        <p data-i18n="home.intro.p2">Notre connaissance du terrain et des procédures locales nous permet de préparer chaque opération avec rigueur, puis de la conduire en coordination avec les capitaines, les autorités portuaires et les partenaires concernés.</p>
+        <p data-i18n="home.intro.p3">Créée le 14 octobre 2026, Sealinks est une entreprise nouvelle, ancrée à Lomé. Notre zone d’intervention couvre les villes et pays d’Afrique de l’Ouest, et nous nous appuyons sur des partenariats dans le monde entier, notamment à Londres et en Amérique.</p>
         <ul class="signal-list">
-          <li>Location d’équipements pour opérations ship-to-ship</li>
-          <li>Consignation et assistance aux navires en escale</li>
-          <li>Relèves d’équipages et livraison de colis à bord</li>
-          <li>Logistique, transit et transport de vos marchandises</li>
+          <li data-i18n="home.sig.1">Location d’équipements pour opérations ship-to-ship</li>
+          <li data-i18n="home.sig.2">Consignation et assistance aux navires en escale</li>
+          <li data-i18n="home.sig.3">Relèves d’équipages et livraison de colis à bord</li>
+          <li data-i18n="home.sig.4">Logistique, transit et transport de vos marchandises</li>
         </ul>
-        <p class="intro-cta"><a class="btn btn-ghost" href="a-propos.html">En savoir plus</a></p>
+        <p class="intro-cta"><a class="btn btn-ghost" href="a-propos.html" data-i18n="home.intro.cta">En savoir plus</a></p>
       </div>
       <figure class="duo-photo">
-        <img src="assets/sealinks-photos/sts-vue-laterale.jpg" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
-        <figcaption><span class="cap-dot" aria-hidden="true"></span>Signal 01 — Transbordement en rade de Lomé</figcaption>
+        <img src="assets/sealinks-photos/sts-vue-laterale.jpg" data-i18n-alt="alt.home.intro" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
+        <figcaption data-i18n="home.cap.intro"><span class="cap-dot" aria-hidden="true"></span>Signal 01 — Transbordement en rade de Lomé</figcaption>
       </figure>
     </div>
   </section>
@@ -111,100 +116,100 @@
   <section class="section services">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Nos services</p>
-        <h2>Quatorze activités, un seul cap</h2>
-        <p class="section-lead">De la préparation de l’opération à la fin de l’escale, nous couvrons les besoins essentiels des navires, des équipages et des marchandises.</p>
+        <p class="kicker" data-i18n="sec.services"><span class="kicker-dot" aria-hidden="true"></span>Nos services</p>
+        <h2 data-i18n="sec.14.h2">Quatorze activités, un seul cap</h2>
+        <p class="section-lead" data-i18n="sec.14.lead">De la préparation de l’opération à la fin de l’escale, nous couvrons les besoins essentiels des navires, des équipages et des marchandises.</p>
       </div>
 
       <div class="group">
-        <h3 class="group-label"><span class="group-code">Domaine 01</span> Opérations maritimes</h3>
+        <h3 class="group-label" data-i18n="group.1"><span class="group-code">Domaine 01</span> Opérations maritimes</h3>
         <div class="panels">
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · STS</span><span class="panel-num">01</span></p>
-            <h4>Location d’équipements ship-to-ship</h4>
-            <p>Mise à disposition des équipements nécessaires aux opérations de transbordement entre navires : défenses, flexibles et matériel d’assistance, livrés et mis en place selon le plan d’opération.</p>
+            <h4 data-i18n="panel.01.t">Location d’équipements ship-to-ship</h4>
+            <p data-i18n="panel.01.d">Mise à disposition des équipements nécessaires aux opérations de transbordement entre navires : défenses, flexibles et matériel d’assistance, livrés et mis en place selon le plan d’opération.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · CONS</span><span class="panel-num">02</span></p>
-            <h4>Consignation maritime</h4>
-            <p>Représentation de vos navires auprès des autorités portuaires et coordination complète de l’escale, de l’arrivée au départ du navire.</p>
+            <h4 data-i18n="panel.02.t">Consignation maritime</h4>
+            <p data-i18n="home.panel02.d">Représentation de vos navires auprès des autorités portuaires et coordination complète de l’escale, de l’arrivée au départ du navire.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · CRTG</span><span class="panel-num">03</span></p>
-            <h4>Courtage maritime</h4>
-            <p>Mise en relation et accompagnement dans la négociation entre armateurs, affréteurs et opérateurs pour vos opérations commerciales et vos affrètements.</p>
+            <h4 data-i18n="panel.03.t">Courtage maritime</h4>
+            <p data-i18n="panel.03.d">Mise en relation et accompagnement dans la négociation entre armateurs, affréteurs et opérateurs pour vos opérations commerciales et vos affrètements.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · CREW</span><span class="panel-num">04</span></p>
-            <h4>Relèves d’équipages</h4>
-            <p>Organisation des embarquements et des débarquements : accueil des marins, transferts, hébergement si nécessaire et coordination avec les formalités locales.</p>
+            <h4 data-i18n="panel.04.t">Relèves d’équipages</h4>
+            <p data-i18n="panel.04.d">Organisation des embarquements et des débarquements : accueil des marins, transferts, hébergement si nécessaire et coordination avec les formalités locales.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · COLIS</span><span class="panel-num">05</span></p>
-            <h4>Livraison de colis et documents aux navires</h4>
-            <p>Acheminement rapide de vos colis, courriers et documents officiels jusqu’au bord, en rade comme à quai, avec confirmation de remise.</p>
+            <h4 data-i18n="panel.05.t">Livraison de colis et documents aux navires</h4>
+            <p data-i18n="panel.05.d">Acheminement rapide de vos colis, courriers et documents officiels jusqu’au bord, en rade comme à quai, avec confirmation de remise.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · PDR</span><span class="panel-num">06</span></p>
-            <h4>Fourniture de pièces de rechange</h4>
-            <p>Recherche, achat et livraison de pièces de rechange pour navires, avec une coordination pensée pour limiter le temps d’immobilisation de vos unités.</p>
+            <h4 data-i18n="panel.06.t">Fourniture de pièces de rechange</h4>
+            <p data-i18n="panel.06.d">Recherche, achat et livraison de pièces de rechange pour navires, avec une coordination pensée pour limiter le temps d’immobilisation de vos unités.</p>
           </article>
         </div>
       </div>
 
       <div class="group">
-        <h3 class="group-label"><span class="group-code">Domaine 02</span> Logistique et transport</h3>
+        <h3 class="group-label" data-i18n="group.2"><span class="group-code">Domaine 02</span> Logistique et transport</h3>
         <div class="panels">
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · TRS</span><span class="panel-num">07</span></p>
-            <h4>Transit</h4>
-            <p>Gestion des formalités de transit de vos marchandises et accompagnement dans les démarches documentaires liées à leur circulation.</p>
+            <h4 data-i18n="panel.07.t">Transit</h4>
+            <p data-i18n="panel.07.d">Gestion des formalités de transit de vos marchandises et accompagnement dans les démarches documentaires liées à leur circulation.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · LOG</span><span class="panel-num">08</span></p>
-            <h4>Logistique</h4>
-            <p>Coordination de la chaîne logistique complète : réception, stockage temporaire, préparation et expédition de vos biens.</p>
+            <h4 data-i18n="panel.08.t">Logistique</h4>
+            <p data-i18n="panel.08.d">Coordination de la chaîne logistique complète : réception, stockage temporaire, préparation et expédition de vos biens.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · MAN</span><span class="panel-num">09</span></p>
-            <h4>Manutention</h4>
-            <p>Organisation des opérations de manutention portuaire, chargement et déchargement, en coordination avec les opérateurs du port.</p>
+            <h4 data-i18n="panel.09.t">Manutention</h4>
+            <p data-i18n="panel.09.d">Organisation des opérations de manutention portuaire, chargement et déchargement, en coordination avec les opérateurs du port.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · TRP</span><span class="panel-num">10</span></p>
-            <h4>Transport</h4>
-            <p>Acheminement de vos marchandises et équipements par voie terrestre, du port vers leur destination et inversement.</p>
+            <h4 data-i18n="panel.10.t">Transport</h4>
+            <p data-i18n="panel.10.d">Acheminement de vos marchandises et équipements par voie terrestre, du port vers leur destination et inversement.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · IEX</span><span class="panel-num">11</span></p>
-            <h4>Import-export</h4>
-            <p>Accompagnement de vos opérations d’importation et d’exportation, en lien avec vos fournisseurs, vos clients et les intervenants de la chaîne.</p>
+            <h4 data-i18n="panel.11.t">Import-export</h4>
+            <p data-i18n="panel.11.d">Accompagnement de vos opérations d’importation et d’exportation, en lien avec vos fournisseurs, vos clients et les intervenants de la chaîne.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · SHP</span><span class="panel-num">12</span></p>
-            <h4>Shipping</h4>
-            <p>Coordination des mouvements de navires et des opérations commerciales associées, pour des escales préparées et sans surprise.</p>
+            <h4 data-i18n="panel.12.t">Shipping</h4>
+            <p data-i18n="panel.12.d">Coordination des mouvements de navires et des opérations commerciales associées, pour des escales préparées et sans surprise.</p>
           </article>
         </div>
       </div>
 
       <div class="group">
-        <h3 class="group-label"><span class="group-code">Domaine 03</span> Services aux entreprises</h3>
+        <h3 class="group-label" data-i18n="group.3"><span class="group-code">Domaine 03</span> Services aux entreprises</h3>
         <div class="panels panels-two">
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · REP</span><span class="panel-num">13</span></p>
-            <h4>Représentation commerciale</h4>
-            <p>Représentation de vos intérêts commerciaux sur place : présence locale, suivi de vos partenaires et relais de vos opérations dans la sous-région.</p>
+            <h4 data-i18n="panel.13.t">Représentation commerciale</h4>
+            <p data-i18n="panel.13.d">Représentation de vos intérêts commerciaux sur place : présence locale, suivi de vos partenaires et relais de vos opérations dans la sous-région.</p>
           </article>
           <article class="panel">
             <p class="panel-top"><span class="sig">SIG · CNS</span><span class="panel-num">14</span></p>
-            <h4>Conseil maritime, portuaire et logistique</h4>
-            <p>Un regard expérimenté sur vos projets et vos opérations : faisabilité, organisation, choix des partenaires et mise en place des procédures.</p>
+            <h4 data-i18n="panel.14.t">Conseil maritime, portuaire et logistique</h4>
+            <p data-i18n="panel.14.d">Un regard expérimenté sur vos projets et vos opérations : faisabilité, organisation, choix des partenaires et mise en place des procédures.</p>
           </article>
         </div>
       </div>
 
-      <p class="services-note">Un besoin particulier ? Chaque opération a ses contraintes. Décrivez-nous votre besoin : nous étudions la solution adaptée avec vous, en toute transparence. <a href="contact.html">Parlons-en</a></p>
+      <p class="services-note" data-i18n="home.note">Un besoin particulier ? Chaque opération a ses contraintes. Décrivez-nous votre besoin : nous étudions la solution adaptée avec vous, en toute transparence. <a href="contact.html">Parlons-en</a></p>
     </div>
   </section>
 
@@ -212,26 +217,26 @@
   <section class="section veille">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Sur le terrain</p>
-        <h2>La veille, en images</h2>
-        <p class="section-lead">Des opérations conduites par nos équipes, entre rade et pleine mer, de jour comme de nuit.</p>
+        <p class="kicker" data-i18n="sec.field"><span class="kicker-dot" aria-hidden="true"></span>Sur le terrain</p>
+        <h2 data-i18n="home.watch.h2">La veille, en images</h2>
+        <p class="section-lead" data-i18n="home.watch.lead">Des opérations conduites par nos équipes, entre rade et pleine mer, de jour comme de nuit.</p>
       </div>
       <div class="watch-grid">
         <figure class="watch-photo">
-          <img src="assets/sealinks-photos/sts-vue-plongeante.jpg" alt="Vue plongeante de deux pétroliers amarrés bord à bord en pleine mer">
-          <figcaption><span class="cap-dot" aria-hidden="true"></span>Transbordement entre pétroliers</figcaption>
+          <img src="assets/sealinks-photos/sts-vue-plongeante.jpg" data-i18n-alt="alt.sts.top" alt="Vue plongeante de deux pétroliers amarrés bord à bord en pleine mer">
+          <figcaption data-i18n="home.cap.1"><span class="cap-dot" aria-hidden="true"></span>Transbordement entre pétroliers</figcaption>
         </figure>
         <figure class="watch-photo">
-          <img src="assets/sealinks-photos/plateforme-offshore.jpg" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
-          <figcaption><span class="cap-dot" aria-hidden="true"></span>Support aux opérations offshore</figcaption>
+          <img src="assets/sealinks-photos/plateforme-offshore.jpg" data-i18n-alt="alt.platform.home" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
+          <figcaption data-i18n="home.cap.2"><span class="cap-dot" aria-hidden="true"></span>Support aux opérations offshore</figcaption>
         </figure>
         <figure class="watch-photo">
-          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" alt="Deux navires amarrés bord à bord, assistés par un remorqueur">
-          <figcaption><span class="cap-dot" aria-hidden="true"></span>Assistance et remorquage</figcaption>
+          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" data-i18n-alt="alt.tug" alt="Deux navires amarrés bord à bord, assistés par un remorqueur">
+          <figcaption data-i18n="home.cap.3"><span class="cap-dot" aria-hidden="true"></span>Assistance et remorquage</figcaption>
         </figure>
         <figure class="watch-photo">
-          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers bord à bord sous un soleil éclatant">
-          <figcaption><span class="cap-dot" aria-hidden="true"></span>Opérations au large</figcaption>
+          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" data-i18n-alt="alt.sts.rear.sun" alt="Vue aérienne arrière de deux pétroliers bord à bord sous un soleil éclatant">
+          <figcaption data-i18n="home.cap.4"><span class="cap-dot" aria-hidden="true"></span>Opérations au large</figcaption>
         </figure>
       </div>
     </div>
@@ -241,38 +246,38 @@
   <section class="section engagements">
     <div class="wrap">
       <div class="section-head valeurs-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Nos repères</p>
-        <h2>Nos valeurs</h2>
-        <p class="section-lead">Trois valeurs fondamentales (TIC) : Transparence, Intégrité et Confiance, soutenues par deux exigences essentielles : Sécurité et Performance.</p>
+        <p class="kicker" data-i18n="sec.bearings"><span class="kicker-dot" aria-hidden="true"></span>Nos repères</p>
+        <h2 data-i18n="home.values.h2">Nos valeurs</h2>
+        <p class="section-lead" data-i18n="home.values.lead">Trois valeurs fondamentales (TIC) : Transparence, Intégrité et Confiance, soutenues par deux exigences essentielles : Sécurité et Performance.</p>
       </div>
       <div class="values-grid">
         <article class="value-card">
-          <img src="assets/sealinks-photos/plateforme-offshore.jpg" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
-          <h3>Transparence</h3>
-          <p>Clarté et ouverture.</p>
+          <img src="assets/sealinks-photos/plateforme-offshore.jpg" data-i18n-alt="alt.platform.home" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
+          <h3 data-i18n="val.transparency.t">Transparence</h3>
+          <p data-i18n="val.transparency.d">Clarté et ouverture.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
-          <h3>Intégrité</h3>
-          <p>Éthique et responsabilité.</p>
+          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" data-i18n-alt="alt.tug.sea" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
+          <h3 data-i18n="val.integrity.t">Intégrité</h3>
+          <p data-i18n="val.integrity.d">Éthique et responsabilité.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
-          <h3>Confiance</h3>
-          <p>Fiabilité et engagement.</p>
+          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" data-i18n-alt="alt.sts.rear" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
+          <h3 data-i18n="val.trust.t">Confiance</h3>
+          <p data-i18n="val.trust.d">Fiabilité et engagement.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/operations-pont-navires.jpg" alt="Vue depuis le pont d’un navire pendant une opération bord à bord">
-          <h3>Sécurité</h3>
-          <p>Protection et prévention.</p>
+          <img src="assets/sealinks-photos/operations-pont-navires.jpg" data-i18n-alt="alt.deck" alt="Vue depuis le pont d’un navire pendant une opération bord à bord">
+          <h3 data-i18n="val.safety.t">Sécurité</h3>
+          <p data-i18n="val.safety.d">Protection et prévention.</p>
         </article>
         <article class="value-card value-card-wide">
-          <img src="assets/sealinks-photos/sts-vue-laterale.jpg" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
-          <h3>Performance</h3>
-          <p>Efficacité et excellence opérationnelle.</p>
+          <img src="assets/sealinks-photos/sts-vue-laterale.jpg" data-i18n-alt="alt.home.intro" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
+          <h3 data-i18n="val.performance.t">Performance</h3>
+          <p data-i18n="val.performance.d">Efficacité et excellence opérationnelle.</p>
         </article>
       </div>
-      <p class="values-more"><a class="btn btn-ghost" href="a-propos.html">Découvrir nos valeurs en détail</a></p>
+      <p class="values-more"><a class="btn btn-ghost" href="a-propos.html" data-i18n="home.values.more">Découvrir nos valeurs en détail</a></p>
     </div>
   </section>
 
@@ -286,9 +291,9 @@
       </div>
     </div>
     <div class="wrap cta-inner">
-      <h2>Un navire en escale, une opération à préparer ?</h2>
-      <p>Parlez-nous de votre besoin, nous vous répondons rapidement.</p>
-      <a class="btn" href="contact.html">Contactez-nous</a>
+      <h2 data-i18n="home.cta.h2">Un navire en escale, une opération à préparer ?</h2>
+      <p data-i18n="home.cta.p">Parlez-nous de votre besoin, nous vous répondons rapidement.</p>
+      <a class="btn" href="contact.html" data-i18n="cta.btn">Contactez-nous</a>
     </div>
   </section>
 
@@ -299,50 +304,51 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <img class="footer-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
-        <p>Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
-        <p class="footer-socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
+        <p data-i18n="footer.brand">Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
+        <p class="footer-socials" data-i18n="footer.socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <h4 data-i18n="footer.nav.t">Navigation</h4>
         <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="a-propos.html">À propos</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4 data-i18n="footer.svc.t">Services</h4>
         <ul>
-          <li><a href="services.html">Location d’équipements ship-to-ship</a></li>
-          <li><a href="services.html">Consignation maritime</a></li>
-          <li><a href="services.html">Relèves d’équipages</a></li>
-          <li><a href="services.html">Logistique et transit</a></li>
-          <li><a href="services.html">Courtage maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.sts">Location d’équipements ship-to-ship</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.cons">Consignation maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crew">Relèves d’équipages</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.log">Logistique et transit</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crtg">Courtage maritime</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4 data-i18n="footer.contact.t">Contact</h4>
         <ul>
           <li>Lomé, Togo</li>
           <li><a href="tel:+22890012526">+228 90 01 25 26</a></li>
           <li><a href="tel:+22891209797">+228 91 20 97 97</a></li>
           <li><a href="mailto:Ltdsealinks@gmail.com">Ltdsealinks@gmail.com</a></li>
           <li><a href="https://wa.me/22890012526" target="_blank" rel="noopener">WhatsApp : +228 90 01 25 26</a></li>
-          <li>Lun. – ven. : 8h00 – 17h30</li>
-          <li>Sam. : 9h00 – 13h30</li>
+          <li data-i18n="footer.hours.1">Lun. – ven. : 8h00 – 17h30</li>
+          <li data-i18n="footer.hours.2">Sam. : 9h00 – 13h30</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>© 2026 Sealinks SARL U. Tous droits réservés.</span>
-      <span class="demo-note">Version démo, contenus exemples</span>
+      <span data-i18n="footer.rights">© 2026 Sealinks SARL U. Tous droits réservés.</span>
+      <span class="demo-note" data-i18n="footer.demo">Version démo, contenus exemples</span>
     </div>
   </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>

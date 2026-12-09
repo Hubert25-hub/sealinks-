@@ -803,3 +803,31 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
   .form-block { padding: 26px 20px 28px; }
   .info-block { padding: 24px 20px 26px; }
 }
+
+/* ---------- Bascule de langue FR / EN (bloc additif) ---------- */
+.lang-switch { display: flex; align-items: center; gap: 6px; flex: none; }
+.lang-btn {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 0;
+  color: var(--muted);
+  font-family: 'Saira', sans-serif;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  padding: 7px 10px;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.lang-btn:hover { color: #FFFFFF; }
+.lang-btn.active {
+  background: var(--glow);
+  border-color: var(--glow);
+  color: var(--dark-on-glow);
+  box-shadow: 0 0 14px rgba(86, 197, 233, 0.35);
+}
+.lang-sep { color: var(--glow-line); font-size: 0.8rem; }
+@media (max-width: 860px) {
+  .lang-switch { order: 2; margin-left: auto; }
+  .nav-toggle { order: 3; }
+}

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sealinks LTD · Contact — Variante Radar de nuit</title>
-<meta name="description" content="Contactez Sealinks LTD à Lomé, Togo, pour vos opérations ship-to-ship, la consignation de vos navires, vos relèves d’équipages et votre logistique maritime.">
+<title data-i18n="title.contact">Sealinks LTD · Contact — Variante Radar de nuit</title>
+<meta name="description" data-i18n-meta="meta.contact" content="Contactez Sealinks LTD à Lomé, Togo, pour vos opérations ship-to-ship, la consignation de vos navires, vos relèves d’équipages et votre logistique maritime.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -12,19 +12,24 @@
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Sealinks LTD, retour à l’accueil">
+    <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="Sealinks LTD, retour à l’accueil">
       <img class="brand-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
     </a>
-    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Navigation principale">
+    <button class="nav-toggle" data-i18n-aria="nav.open" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" data-i18n-aria="nav.main" aria-label="Navigation principale">
       <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact</a></li>
       </ul>
-      <a class="btn btn-small" href="contact.html">Demander un devis</a>
+      <a class="btn btn-small" href="contact.html" data-i18n="nav.quote">Demander un devis</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" class="lang-btn" data-setlang="fr" aria-pressed="true">FR</button>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <button type="button" class="lang-btn" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 <main>
@@ -37,11 +42,11 @@
       </div>
     </div>
     <div class="wrap page-hero-inner">
-      <p class="readout page-readout">06°08′ N — 001°13′ E · Port de Lomé · Golfe de Guinée</p>
-      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Nous écrire</p>
-      <h1>Contact</h1>
-      <p class="lead">Une escale à préparer, une opération ship-to-ship, une relève d’équipage : écrivez-nous, nous vous répondons rapidement.</p>
-      <span class="page-coords">Port de Lomé · 6°08′ N — 1°13′ E · Golfe de Guinée</span>
+      <p class="readout page-readout" data-i18n="page.readout">06°08′ N — 001°13′ E · Port de Lomé · Golfe de Guinée</p>
+      <p class="kicker" data-i18n="contact.kicker"><span class="kicker-dot" aria-hidden="true"></span>Nous écrire</p>
+      <h1 data-i18n="contact.h1">Contact</h1>
+      <p class="lead" data-i18n="contact.lead">Une escale à préparer, une opération ship-to-ship, une relève d’équipage : écrivez-nous, nous vous répondons rapidement.</p>
+      <span class="page-coords" data-i18n="page.coords">Port de Lomé · 6°08′ N — 1°13′ E · Golfe de Guinée</span>
     </div>
   </section>
 
@@ -52,80 +57,80 @@
 
         <div class="contact-info">
           <div class="info-block">
-            <h3>Coordonnées</h3>
+            <h3 data-i18n="contact.info.t">Coordonnées</h3>
             <div class="info-row">
-              <span class="label">Adresse</span>
+              <span class="label" data-i18n="contact.lbl.address">Adresse</span>
               <p class="val">Lomé, Togo</p>
             </div>
             <div class="info-row">
-              <span class="label">Téléphone</span>
+              <span class="label" data-i18n="contact.lbl.phone">Téléphone</span>
               <p class="val"><a href="tel:+22890012526">+228 90 01 25 26</a><br><a href="tel:+22891209797">+228 91 20 97 97</a></p>
             </div>
             <div class="info-row">
-              <span class="label">Courriel</span>
+              <span class="label" data-i18n="contact.lbl.email">Courriel</span>
               <p class="val"><a href="mailto:Ltdsealinks@gmail.com">Ltdsealinks@gmail.com</a></p>
             </div>
             <div class="info-row">
-              <span class="label">Horaires</span>
-              <p class="val">Lundi – vendredi : 8h00 – 17h30<br>Samedi : 9h00 – 13h30</p>
+              <span class="label" data-i18n="contact.lbl.hours">Horaires</span>
+              <p class="val" data-i18n="contact.val.hours">Lundi – vendredi : 8h00 – 17h30<br>Samedi : 9h00 – 13h30</p>
             </div>
           </div>
 
           <div class="info-block">
             <h3>WhatsApp</h3>
-            <p class="block-text">Pour une demande urgente liée à une opération en cours, écrivez-nous directement sur WhatsApp.</p>
-            <a class="btn btn-ghost" href="https://wa.me/22890012526" target="_blank" rel="noopener" aria-label="Contacter Sealinks sur WhatsApp">Écrire sur WhatsApp</a>
+            <p class="block-text" data-i18n="contact.wa.text">Pour une demande urgente liée à une opération en cours, écrivez-nous directement sur WhatsApp.</p>
+            <a class="btn btn-ghost" href="https://wa.me/22890012526" target="_blank" rel="noopener" data-i18n-aria="contact.wa.aria" aria-label="Contacter Sealinks sur WhatsApp" data-i18n="contact.wa.btn">Écrire sur WhatsApp</a>
             <p class="after-btn">WhatsApp : +228 90 01 25 26</p>
           </div>
 
           <div class="info-block">
-            <h3>Zone d’intervention</h3>
-            <p class="block-text">Port de Lomé et rade de Lomé, Togo. Villes et pays d’Afrique de l’Ouest, et partenariats dans le monde entier, notamment à Londres et en Amérique.</p>
+            <h3 data-i18n="contact.zone.t">Zone d’intervention</h3>
+            <p class="block-text" data-i18n="contact.zone.text">Port de Lomé et rade de Lomé, Togo. Villes et pays d’Afrique de l’Ouest, et partenariats dans le monde entier, notamment à Londres et en Amérique.</p>
           </div>
         </div>
 
         <div class="contact-form">
           <div class="form-block">
-            <h2>Envoyez-nous votre demande</h2>
-            <p class="form-note">Formulaire de démonstration : les envois seront activés sur le site final. Décrivez votre besoin, nous revenons vers vous avec une réponse adaptée.</p>
+            <h2 data-i18n="contact.form.t">Envoyez-nous votre demande</h2>
+            <p class="form-note" data-i18n="contact.form.note">Formulaire de démonstration : les envois seront activés sur le site final. Décrivez votre besoin, nous revenons vers vous avec une réponse adaptée.</p>
             <form id="demo-form" action="#" method="post" novalidate>
               <div class="field-row">
                 <div class="field">
-                  <label for="f-nom">Nom complet</label>
-                  <input type="text" id="f-nom" name="nom" placeholder="Votre nom" required>
+                  <label for="f-nom" data-i18n="contact.f.name">Nom complet</label>
+                  <input type="text" id="f-nom" name="nom" data-i18n-ph="contact.ph.name" placeholder="Votre nom" required>
                 </div>
                 <div class="field">
-                  <label for="f-entreprise">Entreprise</label>
-                  <input type="text" id="f-entreprise" name="entreprise" placeholder="Nom de votre entreprise">
+                  <label for="f-entreprise" data-i18n="contact.f.company">Entreprise</label>
+                  <input type="text" id="f-entreprise" name="entreprise" data-i18n-ph="contact.ph.company" placeholder="Nom de votre entreprise">
                 </div>
               </div>
               <div class="field-row">
                 <div class="field">
-                  <label for="f-courriel">Courriel</label>
-                  <input type="email" id="f-courriel" name="courriel" placeholder="vous@entreprise.com" required>
+                  <label for="f-courriel" data-i18n="contact.f.email">Courriel</label>
+                  <input type="email" id="f-courriel" name="courriel" data-i18n-ph="contact.ph.emailinput" placeholder="vous@entreprise.com" required>
                 </div>
                 <div class="field">
-                  <label for="f-tel">Téléphone</label>
-                  <input type="tel" id="f-tel" name="telephone" placeholder="Votre numéro">
+                  <label for="f-tel" data-i18n="contact.f.phone">Téléphone</label>
+                  <input type="tel" id="f-tel" name="telephone" data-i18n-ph="contact.ph.phoneinput" placeholder="Votre numéro">
                 </div>
               </div>
               <div class="field">
-                <label for="f-sujet">Votre besoin</label>
+                <label for="f-sujet" data-i18n="contact.f.need">Votre besoin</label>
                 <select id="f-sujet" name="sujet">
-                  <option>Opération ship-to-ship</option>
-                  <option>Consignation maritime</option>
-                  <option>Relève d’équipage</option>
-                  <option>Logistique et transit</option>
-                  <option>Pièces de rechange ou colis pour un navire</option>
-                  <option>Autre demande</option>
+                  <option data-i18n="contact.opt.1">Opération ship-to-ship</option>
+                  <option data-i18n="contact.opt.2">Consignation maritime</option>
+                  <option data-i18n="contact.opt.3">Relève d’équipage</option>
+                  <option data-i18n="contact.opt.4">Logistique et transit</option>
+                  <option data-i18n="contact.opt.5">Pièces de rechange ou colis pour un navire</option>
+                  <option data-i18n="contact.opt.6">Autre demande</option>
                 </select>
               </div>
               <div class="field">
-                <label for="f-message">Message</label>
-                <textarea id="f-message" name="message" rows="6" placeholder="Décrivez votre opération ou votre demande : navire, dates envisagées, port, besoins précis." required></textarea>
+                <label for="f-message" data-i18n="contact.f.message">Message</label>
+                <textarea id="f-message" name="message" rows="6" data-i18n-ph="contact.ph.message" placeholder="Décrivez votre opération ou votre demande : navire, dates envisagées, port, besoins précis." required></textarea>
               </div>
-              <button type="submit" class="btn">Envoyer la demande</button>
-              <div class="form-feedback" id="form-feedback" role="status">
+              <button type="submit" class="btn" data-i18n="contact.submit">Envoyer la demande</button>
+              <div class="form-feedback" id="form-feedback" role="status" data-i18n="contact.feedback">
                 Merci pour votre message. Ceci est un formulaire de démonstration : aucun envoi n’a été effectué. Sur le site final, votre demande arrivera directement à l’équipe Sealinks.
               </div>
             </form>
@@ -143,50 +148,51 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <img class="footer-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
-        <p>Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
-        <p class="footer-socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
+        <p data-i18n="footer.brand">Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
+        <p class="footer-socials" data-i18n="footer.socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <h4 data-i18n="footer.nav.t">Navigation</h4>
         <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="a-propos.html">À propos</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4 data-i18n="footer.svc.t">Services</h4>
         <ul>
-          <li><a href="services.html">Location d’équipements ship-to-ship</a></li>
-          <li><a href="services.html">Consignation maritime</a></li>
-          <li><a href="services.html">Relèves d’équipages</a></li>
-          <li><a href="services.html">Logistique et transit</a></li>
-          <li><a href="services.html">Courtage maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.sts">Location d’équipements ship-to-ship</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.cons">Consignation maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crew">Relèves d’équipages</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.log">Logistique et transit</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crtg">Courtage maritime</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4 data-i18n="footer.contact.t">Contact</h4>
         <ul>
           <li>Lomé, Togo</li>
           <li><a href="tel:+22890012526">+228 90 01 25 26</a></li>
           <li><a href="tel:+22891209797">+228 91 20 97 97</a></li>
           <li><a href="mailto:Ltdsealinks@gmail.com">Ltdsealinks@gmail.com</a></li>
           <li><a href="https://wa.me/22890012526" target="_blank" rel="noopener">WhatsApp : +228 90 01 25 26</a></li>
-          <li>Lun. – ven. : 8h00 – 17h30</li>
-          <li>Sam. : 9h00 – 13h30</li>
+          <li data-i18n="footer.hours.1">Lun. – ven. : 8h00 – 17h30</li>
+          <li data-i18n="footer.hours.2">Sam. : 9h00 – 13h30</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>© 2026 Sealinks SARL U. Tous droits réservés.</span>
-      <span class="demo-note">Version démo, contenus exemples</span>
+      <span data-i18n="footer.rights">© 2026 Sealinks SARL U. Tous droits réservés.</span>
+      <span class="demo-note" data-i18n="footer.demo">Version démo, contenus exemples</span>
     </div>
   </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sealinks LTD · À propos — Variante Radar de nuit</title>
-<meta name="description" content="Sealinks LTD, société de services maritimes et de logistique basée à Lomé, au Togo : opérations ship-to-ship, consignation, logistique et conseil maritime en Afrique de l’Ouest.">
+<title data-i18n="title.about">Sealinks LTD · À propos — Variante Radar de nuit</title>
+<meta name="description" data-i18n-meta="meta.about" content="Sealinks LTD, société de services maritimes et de logistique basée à Lomé, au Togo : opérations ship-to-ship, consignation, logistique et conseil maritime en Afrique de l’Ouest.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -12,19 +12,24 @@
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Sealinks LTD, retour à l’accueil">
+    <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="Sealinks LTD, retour à l’accueil">
       <img class="brand-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
     </a>
-    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Navigation principale">
+    <button class="nav-toggle" data-i18n-aria="nav.open" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" data-i18n-aria="nav.main" aria-label="Navigation principale">
       <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="a-propos.html" class="active">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="a-propos.html" class="active" data-i18n="nav.about">À propos</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
       </ul>
-      <a class="btn btn-small" href="contact.html">Demander un devis</a>
+      <a class="btn btn-small" href="contact.html" data-i18n="nav.quote">Demander un devis</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" class="lang-btn" data-setlang="fr" aria-pressed="true">FR</button>
+      <span class="lang-sep" aria-hidden="true">|</span>
+      <button type="button" class="lang-btn" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 <main>
@@ -37,11 +42,11 @@
       </div>
     </div>
     <div class="wrap page-hero-inner">
-      <p class="readout page-readout">06°08′ N — 001°13′ E · Port de Lomé · Golfe de Guinée</p>
-      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>La société</p>
-      <h1>À <span class="glow-word">propos</span></h1>
-      <p class="lead">Sealinks LTD, société de services maritimes et de logistique créée le 14 octobre 2026 à Lomé, au service des navires, des équipages et des marchandises, au Togo et en Afrique de l’Ouest.</p>
-      <span class="page-coords">Port de Lomé · 6°08′ N — 1°13′ E · Golfe de Guinée</span>
+      <p class="readout page-readout" data-i18n="page.readout">06°08′ N — 001°13′ E · Port de Lomé · Golfe de Guinée</p>
+      <p class="kicker" data-i18n="about.kicker"><span class="kicker-dot" aria-hidden="true"></span>La société</p>
+      <h1 data-i18n="about.h1">À <span class="glow-word">propos</span></h1>
+      <p class="lead" data-i18n="about.lead">Sealinks LTD, société de services maritimes et de logistique créée le 14 octobre 2026 à Lomé, au service des navires, des équipages et des marchandises, au Togo et en Afrique de l’Ouest.</p>
+      <span class="page-coords" data-i18n="page.coords">Port de Lomé · 6°08′ N — 1°13′ E · Golfe de Guinée</span>
     </div>
   </section>
 
@@ -49,8 +54,8 @@
   <section class="section veille" style="padding-top:56px;">
     <div class="wrap">
       <figure class="watch-photo full">
-        <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
-        <figcaption><span class="cap-dot" aria-hidden="true"></span>Fig. 01 · En pleine mer — Deux pétroliers bord à bord, vue aérienne arrière</figcaption>
+        <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" data-i18n-alt="alt.sts.rear" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
+        <figcaption data-i18n="about.cap.1"><span class="cap-dot" aria-hidden="true"></span>Fig. 01 · En pleine mer — Deux pétroliers bord à bord, vue aérienne arrière</figcaption>
       </figure>
     </div>
   </section>
@@ -59,18 +64,18 @@
   <section class="section intro">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>01 · Notre société</p>
-        <h2>Le lien entre vos navires et la terre</h2>
+        <p class="kicker" data-i18n="about.k01"><span class="kicker-dot" aria-hidden="true"></span>01 · Notre société</p>
+        <h2 data-i18n="about.s1.h2">Le lien entre vos navires et la terre</h2>
       </div>
       <div class="intro-grid">
         <div class="intro-text">
-          <p>Sealinks LTD, de raison sociale Sealinks SARL U au Togo, est une société de services maritimes et de logistique basée à Lomé. Notre nom dit notre métier : créer le lien entre les navires, les équipages, les marchandises et tous ceux qui les attendent à terre.</p>
-          <p>Nous intervenons dans les opérations ship-to-ship, la consignation maritime, les relèves d’équipages, la fourniture de pièces de rechange et la livraison de colis à bord, ainsi que dans le transit, la manutention et le transport. Cette diversité nous permet de prendre en charge une escale ou une opération dans son ensemble, plutôt que par morceaux.</p>
-          <p>Sealinks est une entreprise nouvelle, créée le 14 octobre 2026 : il n’y a donc pas encore d’historique à raconter, ni de chiffres clés ou d’équipe à présenter. Nous présentons ici l’essentiel : notre description, nos activités et les valeurs qui guident chacune de nos opérations.</p>
+          <p data-i18n="about.s1.p1">Sealinks LTD, de raison sociale Sealinks SARL U au Togo, est une société de services maritimes et de logistique basée à Lomé. Notre nom dit notre métier : créer le lien entre les navires, les équipages, les marchandises et tous ceux qui les attendent à terre.</p>
+          <p data-i18n="about.s1.p2">Nous intervenons dans les opérations ship-to-ship, la consignation maritime, les relèves d’équipages, la fourniture de pièces de rechange et la livraison de colis à bord, ainsi que dans le transit, la manutention et le transport. Cette diversité nous permet de prendre en charge une escale ou une opération dans son ensemble, plutôt que par morceaux.</p>
+          <p data-i18n="about.s1.p3">Sealinks est une entreprise nouvelle, créée le 14 octobre 2026 : il n’y a donc pas encore d’historique à raconter, ni de chiffres clés ou d’équipe à présenter. Nous présentons ici l’essentiel : notre description, nos activités et les valeurs qui guident chacune de nos opérations.</p>
         </div>
         <figure class="duo-photo">
-          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
-          <figcaption><span class="cap-dot" aria-hidden="true"></span>Fig. 02 · Assistance — Navires à couple, remorqueur en appui</figcaption>
+          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" data-i18n-alt="alt.tug.sea" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
+          <figcaption data-i18n="about.cap.2"><span class="cap-dot" aria-hidden="true"></span>Fig. 02 · Assistance — Navires à couple, remorqueur en appui</figcaption>
         </figure>
       </div>
     </div>
@@ -80,12 +85,12 @@
   <section class="section engagements">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>02 · Notre manière de travailler</p>
-        <h2>Préparer à terre, réussir en mer</h2>
+        <p class="kicker" data-i18n="about.k02"><span class="kicker-dot" aria-hidden="true"></span>02 · Notre manière de travailler</p>
+        <h2 data-i18n="about.s2.h2">Préparer à terre, réussir en mer</h2>
       </div>
       <div class="prose-cols">
-        <p>Une opération maritime réussie se joue avant le premier amarrage. Nous préparons chaque intervention en amont : équipements vérifiés, coordinations faites avec les capitaines et les autorités, documents prêts. Le jour venu, l’équipe suit l’opération pas à pas et reste joignable jusqu’à sa clôture.</p>
-        <p>Notre zone d’intervention couvre le port de Lomé et sa rade, les villes et pays d’Afrique de l’Ouest, et nous nous appuyons sur des partenariats dans le monde entier, notamment à Londres et en Amérique. Pour chaque demande, nous disons clairement ce que nous pouvons prendre en charge et dans quels délais, afin que nos clients puissent planifier en confiance.</p>
+        <p data-i18n="about.s2.p1">Une opération maritime réussie se joue avant le premier amarrage. Nous préparons chaque intervention en amont : équipements vérifiés, coordinations faites avec les capitaines et les autorités, documents prêts. Le jour venu, l’équipe suit l’opération pas à pas et reste joignable jusqu’à sa clôture.</p>
+        <p data-i18n="about.s2.p2">Notre zone d’intervention couvre le port de Lomé et sa rade, les villes et pays d’Afrique de l’Ouest, et nous nous appuyons sur des partenariats dans le monde entier, notamment à Londres et en Amérique. Pour chaque demande, nous disons clairement ce que nous pouvons prendre en charge et dans quels délais, afin que nos clients puissent planifier en confiance.</p>
       </div>
     </div>
   </section>
@@ -94,57 +99,57 @@
   <section class="section engagements" style="background:var(--night);">
     <div class="wrap">
       <div class="section-head valeurs-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>03 · Nos valeurs</p>
-        <h2>Nos valeurs</h2>
-        <p class="section-lead">Nos valeurs (TIC) fondamentales, soutenues par deux exigences essentielles.</p>
+        <p class="kicker" data-i18n="about.k03"><span class="kicker-dot" aria-hidden="true"></span>03 · Nos valeurs</p>
+        <h2 data-i18n="about.s3.h2">Nos valeurs</h2>
+        <p class="section-lead" data-i18n="about.values.lead">Nos valeurs (TIC) fondamentales, soutenues par deux exigences essentielles.</p>
       </div>
       <div class="values-grid">
         <article class="value-card">
-          <img src="assets/sealinks-photos/plateforme-offshore.jpg" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
-          <h3>Transparence</h3>
-          <p>Clarté et ouverture.</p>
+          <img src="assets/sealinks-photos/plateforme-offshore.jpg" data-i18n-alt="alt.platform.home" alt="Plateforme offshore auto-élévatrice vue du ciel, au milieu de l’océan">
+          <h3 data-i18n="val.transparency.t">Transparence</h3>
+          <p data-i18n="val.transparency.d">Clarté et ouverture.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
-          <h3>Intégrité</h3>
-          <p>Éthique et responsabilité.</p>
+          <img src="assets/sealinks-photos/navires-assistance-remorqueur.jpg" data-i18n-alt="alt.tug.sea" alt="Deux navires amarrés bord à bord en pleine mer, assistés par un remorqueur">
+          <h3 data-i18n="val.integrity.t">Intégrité</h3>
+          <p data-i18n="val.integrity.d">Éthique et responsabilité.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
-          <h3>Confiance</h3>
-          <p>Fiabilité et engagement.</p>
+          <img src="assets/sealinks-photos/sts-aerien-poupe.jpg" data-i18n-alt="alt.sts.rear" alt="Vue aérienne arrière de deux pétroliers amarrés bord à bord en pleine mer">
+          <h3 data-i18n="val.trust.t">Confiance</h3>
+          <p data-i18n="val.trust.d">Fiabilité et engagement.</p>
         </article>
         <article class="value-card">
-          <img src="assets/sealinks-photos/operations-pont-navires.jpg" alt="Vue depuis le pont d’un navire pendant une opération bord à bord">
-          <h3>Sécurité</h3>
-          <p>Protection et prévention.</p>
+          <img src="assets/sealinks-photos/operations-pont-navires.jpg" data-i18n-alt="alt.deck" alt="Vue depuis le pont d’un navire pendant une opération bord à bord">
+          <h3 data-i18n="val.safety.t">Sécurité</h3>
+          <p data-i18n="val.safety.d">Protection et prévention.</p>
         </article>
         <article class="value-card value-card-wide">
-          <img src="assets/sealinks-photos/sts-vue-laterale.jpg" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
-          <h3>Performance</h3>
-          <p>Efficacité et excellence opérationnelle.</p>
+          <img src="assets/sealinks-photos/sts-vue-laterale.jpg" data-i18n-alt="alt.home.intro" alt="Vue aérienne latérale de deux navires en opération de transbordement, avec un remorqueur et une plateforme au loin">
+          <h3 data-i18n="val.performance.t">Performance</h3>
+          <p data-i18n="val.performance.d">Efficacité et excellence opérationnelle.</p>
         </article>
       </div>
       <div class="values-details">
         <div class="value-detail">
-          <h4>Transparence</h4>
-          <p>Agir avec clarté et ouverture. Nous privilégions une communication honnête et accessible avec nos clients, partenaires et collaborateurs. Nous garantissons la fiabilité des informations, la traçabilité de nos opérations et une gestion claire de nos engagements.</p>
+          <h4 data-i18n="val.transparency.t">Transparence</h4>
+          <p data-i18n="val.transparency.long">Agir avec clarté et ouverture. Nous privilégions une communication honnête et accessible avec nos clients, partenaires et collaborateurs. Nous garantissons la fiabilité des informations, la traçabilité de nos opérations et une gestion claire de nos engagements.</p>
         </div>
         <div class="value-detail">
-          <h4>Intégrité</h4>
-          <p>Faire de l’éthique notre principe d’action. Nous plaçons l’honnêteté, l’impartialité et le respect des règles au cœur de nos activités. Nous nous engageons à lutter contre toute pratique frauduleuse et à respecter les obligations légales et réglementaires du secteur maritime.</p>
+          <h4 data-i18n="val.integrity.t">Intégrité</h4>
+          <p data-i18n="val.integrity.long">Faire de l’éthique notre principe d’action. Nous plaçons l’honnêteté, l’impartialité et le respect des règles au cœur de nos activités. Nous nous engageons à lutter contre toute pratique frauduleuse et à respecter les obligations légales et réglementaires du secteur maritime.</p>
         </div>
         <div class="value-detail">
-          <h4>Confiance</h4>
-          <p>Construire des relations durables. Nous développons des relations professionnelles fondées sur le respect mutuel, la fiabilité et le respect de la parole donnée. La satisfaction de nos clients et la fidélité de nos partenaires constituent des priorités.</p>
+          <h4 data-i18n="val.trust.t">Confiance</h4>
+          <p data-i18n="val.trust.long">Construire des relations durables. Nous développons des relations professionnelles fondées sur le respect mutuel, la fiabilité et le respect de la parole donnée. La satisfaction de nos clients et la fidélité de nos partenaires constituent des priorités.</p>
         </div>
         <div class="value-detail">
-          <h4>Sécurité</h4>
-          <p>Protéger les personnes, les biens et l’environnement. Nous faisons de la prévention des risques une priorité dans chacune de nos interventions. Nous veillons au respect des normes de sécurité, à la protection des personnes, à la préservation des marchandises et à la réduction des impacts environnementaux liés à nos activités.</p>
+          <h4 data-i18n="val.safety.t">Sécurité</h4>
+          <p data-i18n="val.safety.long">Protéger les personnes, les biens et l’environnement. Nous faisons de la prévention des risques une priorité dans chacune de nos interventions. Nous veillons au respect des normes de sécurité, à la protection des personnes, à la préservation des marchandises et à la réduction des impacts environnementaux liés à nos activités.</p>
         </div>
         <div class="value-detail">
-          <h4>Performance</h4>
-          <p>Viser l’excellence dans chacune de nos opérations. Nous recherchons continuellement l’efficacité, la qualité et l’amélioration de nos prestations. Nous mobilisons nos compétences et nos ressources pour offrir des solutions maritimes fiables, compétitives et adaptées aux besoins de nos clients.</p>
+          <h4 data-i18n="val.performance.t">Performance</h4>
+          <p data-i18n="val.performance.long">Viser l’excellence dans chacune de nos opérations. Nous recherchons continuellement l’efficacité, la qualité et l’amélioration de nos prestations. Nous mobilisons nos compétences et nos ressources pour offrir des solutions maritimes fiables, compétitives et adaptées aux besoins de nos clients.</p>
         </div>
       </div>
     </div>
@@ -154,12 +159,12 @@
   <section class="section engagements">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>04 · Cadre officiel</p>
-        <h2>L’objet de la société</h2>
+        <p class="kicker" data-i18n="about.k04"><span class="kicker-dot" aria-hidden="true"></span>04 · Cadre officiel</p>
+        <h2 data-i18n="about.s4.h2">L’objet de la société</h2>
       </div>
       <div class="prose-cols">
-        <p>La location d’équipements destinés aux opérations ship-to-ship, l’organisation des relèves d’équipages, le transit, le shipping, la consignation maritime, la logistique, la manutention, la représentation commerciale, le courtage maritime, le transport, la fourniture de pièces de rechange pour navires, la livraison de colis et documents aux navires, l’import-export, le conseil dans le domaine maritime, portuaire et logistique.</p>
-        <p>Et généralement, toutes opérations commerciales, industrielles, financières, mobilières ou immobilières se rattachant directement ou indirectement, en totalité ou en partie à l’un quelconque des objets de la société ou à tous autres objets similaires ou connexes.</p>
+        <p data-i18n="about.objet.1">La location d’équipements destinés aux opérations ship-to-ship, l’organisation des relèves d’équipages, le transit, le shipping, la consignation maritime, la logistique, la manutention, la représentation commerciale, le courtage maritime, le transport, la fourniture de pièces de rechange pour navires, la livraison de colis et documents aux navires, l’import-export, le conseil dans le domaine maritime, portuaire et logistique.</p>
+        <p data-i18n="about.objet.2">Et généralement, toutes opérations commerciales, industrielles, financières, mobilières ou immobilières se rattachant directement ou indirectement, en totalité ou en partie à l’un quelconque des objets de la société ou à tous autres objets similaires ou connexes.</p>
       </div>
     </div>
   </section>
@@ -174,9 +179,9 @@
       </div>
     </div>
     <div class="wrap cta-inner">
-      <h2>Travaillons ensemble sur votre prochaine escale</h2>
-      <p>Présentez-nous votre navire, votre cargaison ou votre opération : nous vous répondons rapidement.</p>
-      <a class="btn" href="contact.html">Contactez-nous</a>
+      <h2 data-i18n="about.cta.h2">Travaillons ensemble sur votre prochaine escale</h2>
+      <p data-i18n="about.cta.p">Présentez-nous votre navire, votre cargaison ou votre opération : nous vous répondons rapidement.</p>
+      <a class="btn" href="contact.html" data-i18n="cta.btn">Contactez-nous</a>
     </div>
   </section>
 
@@ -187,50 +192,51 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <img class="footer-logo" src="assets/logo-blanc.svg" alt="Sealinks LTD — your link to maritime solutions">
-        <p>Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
-        <p class="footer-socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
+        <p data-i18n="footer.brand">Your link to maritime solutions. Services maritimes et logistique portuaire à Lomé, au Togo et en Afrique de l’Ouest.</p>
+        <p class="footer-socials" data-i18n="footer.socials">Suivez-nous : <a href="https://www.tiktok.com/@sealinksltd" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/sealinksltd" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/sealinksltd" target="_blank" rel="noopener">Facebook</a> · LinkedIn : @sealinksltd</p>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <h4 data-i18n="footer.nav.t">Navigation</h4>
         <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="a-propos.html">À propos</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4 data-i18n="footer.svc.t">Services</h4>
         <ul>
-          <li><a href="services.html">Location d’équipements ship-to-ship</a></li>
-          <li><a href="services.html">Consignation maritime</a></li>
-          <li><a href="services.html">Relèves d’équipages</a></li>
-          <li><a href="services.html">Logistique et transit</a></li>
-          <li><a href="services.html">Courtage maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.sts">Location d’équipements ship-to-ship</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.cons">Consignation maritime</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crew">Relèves d’équipages</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.log">Logistique et transit</a></li>
+          <li><a href="services.html" data-i18n="foot.svc.crtg">Courtage maritime</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4 data-i18n="footer.contact.t">Contact</h4>
         <ul>
           <li>Lomé, Togo</li>
           <li><a href="tel:+22890012526">+228 90 01 25 26</a></li>
           <li><a href="tel:+22891209797">+228 91 20 97 97</a></li>
           <li><a href="mailto:Ltdsealinks@gmail.com">Ltdsealinks@gmail.com</a></li>
           <li><a href="https://wa.me/22890012526" target="_blank" rel="noopener">WhatsApp : +228 90 01 25 26</a></li>
-          <li>Lun. – ven. : 8h00 – 17h30</li>
-          <li>Sam. : 9h00 – 13h30</li>
+          <li data-i18n="footer.hours.1">Lun. – ven. : 8h00 – 17h30</li>
+          <li data-i18n="footer.hours.2">Sam. : 9h00 – 13h30</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>© 2026 Sealinks SARL U. Tous droits réservés.</span>
-      <span class="demo-note">Version démo, contenus exemples</span>
+      <span data-i18n="footer.rights">© 2026 Sealinks SARL U. Tous droits réservés.</span>
+      <span class="demo-note" data-i18n="footer.demo">Version démo, contenus exemples</span>
     </div>
   </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>
