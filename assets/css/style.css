@@ -579,8 +579,12 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
 @media (max-width: 640px) {
   .section { padding: 76px 0; }
   .panels, .panels-two, .watch-grid, .pledges { grid-template-columns: 1fr; }
-  .values-grid, .values-details { grid-template-columns: 1fr; }
-  .value-card img, .value-card-wide img { height: 220px; }
+  .values-details { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+  .value-card img { height: 128px; }
+  .value-card-wide img { height: 168px; }
+  .value-card h3 { font-size: 0.9rem; margin: 10px 0 3px; }
+  .value-card p { font-size: 0.8rem; }
   .watch-photo img { height: 240px; }
   .hero-inner { padding-top: 140px; padding-bottom: 48px; }
   .hero h1 { font-size: 2.35rem; }
