@@ -34,7 +34,6 @@
     'footer.hours.1': 'Mon – Fri: 8:00 – 17:30',
     'footer.hours.2': 'Sat: 9:00 – 13:30',
     'footer.rights': '© 2026 Sealinks LTD. All rights reserved.',
-    'footer.demo': 'Demo version, sample content',
     'page.readout': '06°08′ N — 001°13′ E · Port of Lomé · Gulf of Guinea',
     'page.coords': 'Port of Lomé · 6°08′ N — 1°13′ E · Gulf of Guinea',
     'sec.services': '<span class="kicker-dot" aria-hidden="true"></span>Our services',
