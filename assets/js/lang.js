@@ -209,6 +209,7 @@
     'contact.f.phone': 'Phone',
     'contact.ph.phoneinput': 'Your number',
     'contact.f.need': 'Your need',
+    'contact.opt.0': 'Quote request',
     'contact.opt.1': 'Ship-to-ship operation',
     'contact.opt.2': 'Maritime consignment',
     'contact.opt.3': 'Crew change',

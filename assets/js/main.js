@@ -11,6 +11,10 @@
 
   // Formulaire de démonstration : aucun envoi réel
   var form = document.getElementById('demo-form');
+  if (form && window.location.hash === '#devis') {
+    var sujet = document.getElementById('f-sujet');
+    if (sujet) { sujet.selectedIndex = 0; }
+  }
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
