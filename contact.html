@@ -7,7 +7,7 @@
 <meta name="description" data-i18n-meta="meta.contact" content="Contactez Sealinks LTD à Lomé, Togo, pour vos opérations ship-to-ship, la consignation de vos navires, vos relèves d’équipages et votre logistique maritime.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/style.css?v=6">
+<link rel="stylesheet" href="assets/css/style.css?v=7">
 </head>
 <body>
 <header class="site-header">
@@ -21,6 +21,7 @@
         <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
         <li><a href="services.html" data-i18n="nav.services">Services</a></li>
         <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
         <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact</a></li>
       </ul>
       <a class="btn btn-small" href="contact.html#devis" data-i18n="nav.quote">Demander un devis</a>
@@ -92,7 +93,7 @@
         <div class="contact-form">
           <div class="form-block">
             <h2 data-i18n="contact.form.t">Envoyez-nous votre demande</h2>
-            <p class="form-note" data-i18n="contact.form.note">Formulaire de démonstration : les envois seront activés sur le site final. Décrivez votre besoin, nous revenons vers vous avec une réponse adaptée.</p>
+            <p class="form-note" data-i18n="contact.form.note">Décrivez votre besoin, puis choisissez l’envoi par courriel ou par WhatsApp : votre demande arrive directement à l’équipe Sealinks.</p>
             <form id="demo-form" action="#" method="post" novalidate>
               <div class="field-row">
                 <div class="field">
@@ -130,9 +131,13 @@
                 <label for="f-message" data-i18n="contact.f.message">Message</label>
                 <textarea id="f-message" name="message" rows="6" data-i18n-ph="contact.ph.message" placeholder="Décrivez votre opération ou votre demande : navire, dates envisagées, port, besoins précis." required></textarea>
               </div>
-              <button type="submit" class="btn" data-i18n="contact.submit">Envoyer la demande</button>
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+              <div class="form-actions">
+                <button type="submit" class="btn" data-i18n="contact.send.email">Envoyer par courriel</button>
+                <button type="button" class="btn btn-ghost" id="send-wa" data-i18n="contact.send.wa">Envoyer par WhatsApp</button>
+              </div>
               <div class="form-feedback" id="form-feedback" role="status" data-i18n="contact.feedback">
-                Merci pour votre message. Ceci est un formulaire de démonstration : aucun envoi n’a été effectué. Sur le site final, votre demande arrivera directement à l’équipe Sealinks.
+                Merci, votre demande a bien été envoyée. L’équipe Sealinks vous répondra directement.
               </div>
             </form>
           </div>
@@ -158,6 +163,7 @@
           <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
           <li><a href="services.html" data-i18n="nav.services">Services</a></li>
           <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
           <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </div>
@@ -193,7 +199,7 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=2"></script>
-<script src="assets/js/lang.js?v=3"></script>
+<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/lang.js?v=5"></script>
 </body>
 </html>
