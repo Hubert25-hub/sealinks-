@@ -22,6 +22,7 @@
         sent: 'Merci, votre demande a bien été envoyée par courriel. L’équipe Sealinks vous répondra directement.',
         fail: 'L’envoi par courriel n’a pas abouti. Essayez l’envoi par WhatsApp, ou écrivez à Ltdsealinks@gmail.com.',
         wa: 'WhatsApp s’ouvre avec votre demande déjà écrite : il ne reste qu’à l’envoyer.',
+        sending: 'Envoi en cours…',
         subject: 'Demande via le site Sealinks'
       },
       en: {
@@ -29,16 +30,18 @@
         sent: 'Thank you, your request has been sent by email. The Sealinks team will reply to you directly.',
         fail: 'The email sending did not go through. Try sending by WhatsApp, or write to Ltdsealinks@gmail.com.',
         wa: 'WhatsApp is opening with your request already written: just press send.',
+        sending: 'Sending…',
         subject: 'Request via the Sealinks website'
       }
     };
     function lang() { return (localStorage.getItem('sealinks-lang') === 'en') ? 'en' : 'fr'; }
-    function showFb(text) {
+    function showFb(text, isError) {
       var fb = document.getElementById('form-feedback');
       if (fb) {
         fb.textContent = text;
+        fb.classList.toggle('error', !!isError);
         fb.classList.add('show');
-        fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        fb.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     }
     function collect() {
@@ -62,7 +65,11 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var d = collect();
-      if (!valid(d)) { showFb(MSG[lang()].err); return; }
+      if (!valid(d)) { showFb(MSG[lang()].err, true); return; }
+      var btn = form.querySelector('button[type="submit"]');
+      var btnLabel = btn ? btn.textContent : '';
+      if (btn) { btn.disabled = true; btn.textContent = MSG[lang()].sending; }
+      function restoreBtn() { if (btn) { btn.disabled = false; btn.textContent = btnLabel; } }
       fetch('https://formsubmit.co/ajax/Ltdsealinks@gmail.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -72,15 +79,16 @@
           _subject: MSG[lang()].subject + ' : ' + d.sujet, _captcha: 'false', _honey: ''
         })
       }).then(function (r) {
+        restoreBtn();
         if (r.ok) { showFb(MSG[lang()].sent); form.reset(); }
-        else { showFb(MSG[lang()].fail); }
-      }).catch(function () { showFb(MSG[lang()].fail); });
+        else { showFb(MSG[lang()].fail, true); }
+      }).catch(function () { restoreBtn(); showFb(MSG[lang()].fail, true); });
     });
     var waBtn = document.getElementById('send-wa');
     if (waBtn) {
       waBtn.addEventListener('click', function () {
         var d = collect();
-        if (!valid(d)) { showFb(MSG[lang()].err); return; }
+        if (!valid(d)) { showFb(MSG[lang()].err, true); return; }
         window.open('https://wa.me/22890012526?text=' + encodeURIComponent(lines(d)), '_blank');
         showFb(MSG[lang()].wa);
       });

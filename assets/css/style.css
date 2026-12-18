@@ -780,14 +780,23 @@ h1, h2, h3, h4 { font-family: 'Saira', sans-serif; line-height: 1.12; color: #F2
 .form-feedback {
   display: none;
   margin-top: 20px;
-  border: 1px solid var(--glow);
-  background: rgba(86, 197, 233, 0.08);
-  color: var(--text);
-  font-size: 0.94rem;
-  padding: 15px 18px;
-  box-shadow: 0 0 18px rgba(86, 197, 233, 0.12);
+  border-radius: 4px;
+  background: var(--glow);
+  color: var(--dark-on-glow);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  padding: 16px 18px;
+  box-shadow: 0 0 22px rgba(86, 197, 233, 0.35);
 }
-.form-feedback.show { display: block; }
+.form-feedback.error {
+  background: #FBE3DE;
+  color: #712B1F;
+  box-shadow: 0 0 22px rgba(224, 120, 86, 0.25);
+}
+.form-feedback.show { display: block; animation: fb-in 0.35s ease; }
+@keyframes fb-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.btn[disabled] { opacity: 0.65; cursor: wait; }
 
 /* ---------- Responsive pages intérieures ---------- */
 @media (max-width: 1020px) {
