@@ -70,17 +70,19 @@
       var btnLabel = btn ? btn.textContent : '';
       if (btn) { btn.disabled = true; btn.textContent = MSG[lang()].sending; }
       function restoreBtn() { if (btn) { btn.disabled = false; btn.textContent = btnLabel; } }
-      fetch('https://formsubmit.co/ajax/Ltdsealinks@gmail.com', {
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
+          access_key: '35ef5cde-99d4-4998-9d7c-ac8a24f97902',
           name: d.nom, email: d.courriel, entreprise: d.entreprise, telephone: d.tel,
           sujet: d.sujet, message: d.message,
-          _subject: MSG[lang()].subject + ' : ' + d.sujet, _captcha: 'false', _honey: ''
+          subject: MSG[lang()].subject + ' : ' + d.sujet, from_name: 'Site Sealinks', botcheck: false
         })
-      }).then(function (r) {
+      }).then(function (r) { return r.json().catch(function () { return null; }); })
+      .then(function (data) {
         restoreBtn();
-        if (r.ok) { showFb(MSG[lang()].sent); form.reset(); }
+        if (data && data.success) { showFb(MSG[lang()].sent); form.reset(); }
         else { showFb(MSG[lang()].fail, true); }
       }).catch(function () { restoreBtn(); showFb(MSG[lang()].fail, true); });
     });
