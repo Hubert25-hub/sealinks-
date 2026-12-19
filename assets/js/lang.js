@@ -98,7 +98,7 @@
     'alt.val.performance': 'Aerial view of a container terminal with vessels at berth',
 
     /* ---------- Accueil ---------- */
-    'title.home': 'Sealinks LTD · Home — Night Radar Variant',
+    'title.home': 'Sealinks LTD · Home',
     'meta.home': 'Sealinks LTD, maritime solutions and port logistics in Lomé, Togo: ship-to-ship operations, maritime consignment, crew changes, transit and logistics.',
     'home.readout': '06°08′ N — 001°13′ E · Lomé, Togo · Round-the-clock watch',
     'home.h1': 'Complete <span class="glow-word">maritime</span> solutions, at the quay and out at sea',
@@ -139,7 +139,7 @@
     'home.cta.p': 'Tell us about your need, we will get back to you quickly.',
 
     /* ---------- Services ---------- */
-    'title.services': 'Sealinks LTD · Services — Night Radar Variant',
+    'title.services': 'Sealinks LTD · Services',
     'meta.services': 'The services of Sealinks LTD in Lomé: rental of ship-to-ship equipment, maritime consignment, brokerage, crew changes, transit, logistics, handling, transport and maritime consulting.',
     'svc.h1': 'Our <span class="glow-word">services</span>',
     'svc.lead': 'Fourteen activities serving vessels, crews and cargo, grouped into three areas of expertise.',
@@ -159,7 +159,7 @@
     'svc.cta.p': 'A transfer, a port call, a crew change: tell us what you are preparing.',
 
     /* ---------- À propos ---------- */
-    'title.about': 'Sealinks LTD · About — Night Radar Variant',
+    'title.about': 'Sealinks LTD · About',
     'meta.about': 'Sealinks LTD, a maritime services and logistics company based in Lomé, Togo: ship-to-ship operations, consignment, logistics and maritime consulting in West Africa.',
     'about.kicker': '<span class="kicker-dot" aria-hidden="true"></span>The company',
     'about.h1': 'About <span class="glow-word">us</span>',
@@ -188,7 +188,7 @@
     'about.cta.p': 'Tell us about your vessel, your cargo or your operation: we will get back to you quickly.',
 
     /* ---------- Contact ---------- */
-    'title.contact': 'Sealinks LTD · Contact — Night Radar Variant',
+    'title.contact': 'Sealinks LTD · Contact',
     'meta.contact': 'Contact Sealinks LTD in Lomé, Togo, for your ship-to-ship operations, the consignment of your vessels, your crew changes and your maritime logistics.',
     'contact.kicker': '<span class="kicker-dot" aria-hidden="true"></span>Write to us',
     'contact.h1': 'Contact',
